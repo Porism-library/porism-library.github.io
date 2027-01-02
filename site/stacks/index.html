@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Apply the saved theme before the page paints, so it never flashes. */
+    try { const t = localStorage.getItem("porism-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <title>The Stacks · Porism</title>
+  <meta name="description" content="A catalog of reviewed PreTeXt editions of public-domain and openly licensed mathematics, and the queue of books waiting to be converted.">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Newly listed editions" href="/feed.xml">
+  
+  
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-name">Porism</span><span class="brand-tag">Classic mathematics, made accessible</span></a>
+      
+
+<nav aria-label="Site">
+  <ul class="menu">
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary class="here">Library</summary>
+        <ul>
+          
+          <li><a href="/browse/">Browse</a></li>
+          
+          <li><a href="/search/">Search</a></li>
+          
+          <li><a href="/stacks/" aria-current="page">The Stacks</a></li>
+          
+          <li><a href="/wanted/">Wanted</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Contribute</summary>
+        <ul>
+          
+          <li><a href="/contribute/">Ways to contribute</a></li>
+          
+          <li><a href="/lend-your-ai/">Lend your AI</a></li>
+          
+          <li><a href="/build-on/">Build on our books</a></li>
+          
+          <li><a href="/queue/">Work queue</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    <li><a href="/docs/">Docs</a></li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>About</summary>
+        <ul>
+          
+          <li><a href="/about/">About Porism</a></li>
+          
+          <li><a href="/how-it-works/">How it works</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    <li><button type="button" class="theme-toggle" id="theme-toggle" aria-live="polite">Theme: Auto</button></li>
+  </ul>
+</nav>
+
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>The Stacks</h1>
+<p>Every listed volume, on bookcases you can arrange by subject, year, author or language. Choose a bookcase to see its books, and a spine to open the book. <span class="ribbon-key" aria-hidden="true"></span> A ribbon marks a volume still being added.</p>
+<div class="filters stacks-tools" hidden>
+  <label>Arrange by <select id="stacks-by"><option value="case">Subject</option><option value="decade">Year</option><option value="author">Author</option><option value="language">Language</option></select></label>
+</div>
+<nav class="stacks-signs" aria-label="Bookcases"><ul><li><a href="#case-logic">Logic and Foundations</a></li><li><a href="#case-algebra">Algebra and Number Theory</a></li><li><a href="#case-analysis">Analysis</a></li><li><a href="#case-geometry">Geometry and Topology</a></li><li><a href="#case-physics">Mathematical Physics</a></li><li><a href="#case-applied">Probability and Applied Mathematics</a></li><li><a href="#case-journals">Journals</a></li></ul></nav>
+<div class="cases">
+
+<section class="bookcase" id="case-logic" aria-labelledby="sign-logic">
+  <h2 class="sign" id="sign-logic">Logic and Foundations</h2>
+  <ul class="shelves">
+    
+    <li class="spine" data-case="Logic and Foundations" data-year="1854" data-author="Boole George Boole" data-language="English" style="--spine: #28406e; --h: 94%; --w: 4rem;">
+      <a href="https://porism-library.org/boole-investigation-laws-thought-1854/">
+        <span class="visually-hidden"><span lang="en">An investigation of the laws of thought</span>, George Boole, 1854</span>
+        <span class="spine-text" aria-hidden="true" title="An investigation of the laws of thought"><span class="spine-title">Investigation of the laws…</span><span class="spine-by">Boole</span></span>
+        <span class="spine-foot" aria-hidden="true">1854</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Logic and Foundations" data-year="1914" data-author="Hausdorff Felix Hausdorff" data-language="German" style="--spine: #7b2d26; --h: 92%; --w: 3.4833333333333334rem;">
+      <a href="https://porism-library.org/hausdorff-grundzuge-mengenlehre-1914/">
+        <span class="visually-hidden"><span lang="de">Grundzüge der Mengenlehre</span>, Felix Hausdorff, 1914</span>
+        <span class="spine-text" aria-hidden="true" title="Grundzüge der Mengenlehre"><span class="spine-title">Grundzüge der Mengenlehre</span><span class="spine-by">Hausdorff</span></span>
+        <span class="spine-foot" aria-hidden="true">1914</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Logic and Foundations" data-year="1925" data-author="Whitehead Alfred North Whitehead" data-language="English" style="--spine: #8a5a1c; --h: 84%; --w: 4rem;">
+      <a href="https://porism-library.org/whitehead-russell-principia-mathematica-v1-1925/">
+        <span class="visually-hidden"><span lang="en">Principia Mathematica, Volume I</span>, Alfred North Whitehead and Bertrand Russell, 1925</span>
+        <span class="spine-text" aria-hidden="true" title="Principia Mathematica, Volume I"><span class="spine-title">Principia Mathematica</span><span class="spine-by">Whitehead</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">I</span>1925</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Logic and Foundations" data-year="1927" data-author="Whitehead Alfred North Whitehead" data-language="English" style="--spine: #8a5a1c; --h: 84%; --w: 4rem;">
+      <a href="https://porism-library.org/whitehead-russell-principia-mathematica-v2-1927/">
+        <span class="visually-hidden"><span lang="en">Principia Mathematica, Volume II</span>, Alfred North Whitehead and Bertrand Russell, 1927</span>
+        <span class="spine-text" aria-hidden="true" title="Principia Mathematica, Volume II"><span class="spine-title">Principia Mathematica</span><span class="spine-by">Whitehead</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">II</span>1927</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Logic and Foundations" data-year="1927" data-author="Whitehead Alfred North Whitehead" data-language="English" style="--spine: #8a5a1c; --h: 84%; --w: 4rem;">
+      <a href="https://porism-library.org/whitehead-russell-principia-mathematica-v3-1927/">
+        <span class="visually-hidden"><span lang="en">Principia Mathematica, Volume III</span>, Alfred North Whitehead and Bertrand Russell, 1927</span>
+        <span class="spine-text" aria-hidden="true" title="Principia Mathematica, Volume III"><span class="spine-title">Principia Mathematica</span><span class="spine-by">Whitehead</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">III</span>1927</span>
+      </a>
+    </li>
+    
+  </ul>
+</section>
+
+<section class="bookcase" id="case-algebra" aria-labelledby="sign-algebra">
+  <h2 class="sign" id="sign-algebra">Algebra and Number Theory</h2>
+  <ul class="shelves">
+    
+    <li class="spine" data-case="Algebra and Number Theory" data-year="1801" data-author="Gauss Carl Friedrich Gauss" data-language="Latin" style="--spine: #28406e; --h: 97%; --w: 3.4833333333333334rem;">
+      <a href="https://porism-library.org/gauss-disquisitiones-1801/">
+        <span class="visually-hidden"><span lang="la">Disquisitiones Arithmeticae</span>, Carl Friedrich Gauss, 1801</span>
+        <span class="spine-text" aria-hidden="true" title="Disquisitiones Arithmeticae"><span class="spine-title">Disquisitiones Arithmeticae</span><span class="spine-by">Gauss</span></span>
+        <span class="spine-foot" aria-hidden="true">1801</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Algebra and Number Theory" data-year="1822" data-author="Euler Leonhard Euler" data-language="English" style="--spine: #1f4e5f; --h: 74%; --w: 4rem;">
+      <a href="https://porism-library.org/euler-elements-algebra-1822/">
+        <span class="visually-hidden"><span lang="en">Elements of Algebra</span>, Leonhard Euler, 1822 (9 of 97 entries listed)</span>
+        <span class="ribbon"></span><span class="spine-text" aria-hidden="true" title="Elements of Algebra (9 of 97 entries listed)"><span class="spine-title">Elements of Algebra</span><span class="spine-by">Euler</span></span>
+        <span class="spine-foot" aria-hidden="true">1822</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Algebra and Number Theory" data-year="1901" data-author="Dickson Leonard Eugene Dickson" data-language="English" style="--spine: #5b3a6b; --h: 80%; --w: 4rem;">
+      <a href="https://porism-library.org/dickson-linear-groups-1901/">
+        <span class="visually-hidden"><span lang="en">Linear Groups</span>, Leonard Eugene Dickson, 1901</span>
+        <span class="spine-text" aria-hidden="true" title="Linear Groups"><span class="spine-title">Linear Groups</span><span class="spine-by">Dickson</span></span>
+        <span class="spine-foot" aria-hidden="true">1901</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Algebra and Number Theory" data-year="1916" data-author="Macaulay F. S. Macaulay" data-language="English" style="--spine: #6b2f45; --h: 76%; --w: 3.2rem;">
+      <a href="https://porism-library.org/macaulay-algebraic-theory-modular-1916/">
+        <span class="visually-hidden"><span lang="en">The algebraic theory of modular systems</span>, F. S. Macaulay, 1916</span>
+        <span class="spine-text" aria-hidden="true" title="The algebraic theory of modular systems"><span class="spine-title">Algebraic theory of modular…</span><span class="spine-by">Macaulay</span></span>
+        <span class="spine-foot" aria-hidden="true">1916</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Algebra and Number Theory" data-year="1919" data-author="Dickson Leonard Eugene Dickson" data-language="English" style="--spine: #2f5d3a; --h: 85%; --w: 4rem;">
+      <a href="https://porism-library.org/dickson-history-theory-numbers-1919/">
+        <span class="visually-hidden"><span lang="en">History of the theory of numbers</span>, Leonard Eugene Dickson, 1919</span>
+        <span class="spine-text" aria-hidden="true" title="History of the theory of numbers"><span class="spine-title">History of the theory of numbers</span><span class="spine-by">Dickson</span></span>
+        <span class="spine-foot" aria-hidden="true">1919</span>
+      </a>
+    </li>
+    
+  </ul>
+</section>
+
+<section class="bookcase" id="case-analysis" aria-labelledby="sign-analysis">
+  <h2 class="sign" id="sign-analysis">Analysis</h2>
+  <ul class="shelves">
+    
+    <li class="spine" data-case="Analysis" data-year="1892" data-author="Riemann Bernhard Riemann" data-language="German" style="--spine: #28406e; --h: 83%; --w: 4rem;">
+      <a href="https://porism-library.org/riemann-gesammelte-mathematische-werke-1892/">
+        <span class="visually-hidden"><span lang="de">Bernhard Riemann&#39;s Gesammelte mathematische Werke und wissenschaftlicher Nachlass</span>, Bernhard Riemann, 1892</span>
+        <span class="spine-text" aria-hidden="true" title="Bernhard Riemann&#39;s Gesammelte mathematische Werke und wissenschaftlicher Nachlass"><span class="spine-title">Bernhard Riemann&#39;s…</span><span class="spine-by">Riemann</span></span>
+        <span class="spine-foot" aria-hidden="true">1892</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Analysis" data-year="1892" data-author="Dedekind Richard Dedekind" data-language="German" style="--spine: #2f5d3a; --h: 92%; --w: 3.2rem;">
+      <a href="https://porism-library.org/dedekind-stetigkeit-1892/">
+        <span class="visually-hidden"><span lang="de">Stetigkeit und irrationale Zahlen</span>, Richard Dedekind, 1892</span>
+        <span class="spine-text" aria-hidden="true" title="Stetigkeit und irrationale Zahlen"><span class="spine-title">Stetigkeit und irrationale…</span><span class="spine-by">Dedekind</span></span>
+        <span class="spine-foot" aria-hidden="true">1892</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Analysis" data-year="1902" data-author="Lamb Horace Lamb" data-language="English" style="--spine: #7b2d26; --h: 98%; --w: 3.8166666666666664rem;">
+      <a href="https://porism-library.org/lamb-infinitesimal-calculus-1902/">
+        <span class="visually-hidden"><span lang="en">An Elementary Course of Infinitesimal Calculus</span>, Horace Lamb, 1902</span>
+        <span class="spine-text" aria-hidden="true" title="An Elementary Course of Infinitesimal Calculus"><span class="spine-title">Elementary Course of Infinitesimal…</span><span class="spine-by">Lamb</span></span>
+        <span class="spine-foot" aria-hidden="true">1902</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Analysis" data-year="1904" data-author="Lebesgue Henri Lebesgue" data-language="French" style="--spine: #2f5d3a; --h: 99%; --w: 3.3166666666666664rem;">
+      <a href="https://porism-library.org/lebesgue-integration-1904/">
+        <span class="visually-hidden"><span lang="fr">Leçons sur l&#39;intégration et la recherche des fonctions primitives</span>, Henri Lebesgue, 1904</span>
+        <span class="spine-text" aria-hidden="true" title="Leçons sur l&#39;intégration et la recherche des fonctions primitives"><span class="spine-title">Leçons sur l&#39;intégration…</span><span class="spine-by">Lebesgue</span></span>
+        <span class="spine-foot" aria-hidden="true">1904</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Analysis" data-year="1908" data-author="Hardy G. H. Hardy" data-language="English" style="--spine: #28406e; --h: 92%; --w: 3.5666666666666664rem;">
+      <a href="https://porism-library.org/hardy-course-pure-mathematics-1908/">
+        <span class="visually-hidden"><span lang="en">A Course of Pure Mathematics</span>, G. H. Hardy, 1908</span>
+        <span class="spine-text" aria-hidden="true" title="A Course of Pure Mathematics"><span class="spine-title">Course of Pure Mathematics</span><span class="spine-by">Hardy</span></span>
+        <span class="spine-foot" aria-hidden="true">1908</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Analysis" data-year="1910" data-author="Peirce B. O. Peirce" data-language="English" style="--spine: #28406e; --h: 76%; --w: 3.3166666666666664rem;">
+      <a href="https://porism-library.org/peirce-table-of-integrals-1910/">
+        <span class="visually-hidden"><span lang="en">A Short Table of Integrals</span>, B. O. Peirce, 1910</span>
+        <span class="spine-text" aria-hidden="true" title="A Short Table of Integrals"><span class="spine-title">Short Table of Integrals</span><span class="spine-by">Peirce</span></span>
+        <span class="spine-foot" aria-hidden="true">1910</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Analysis" data-year="1910" data-author="Hardy G. H. Hardy" data-language="English" style="--spine: #7b2d26; --h: 76%; --w: 3.3166666666666664rem;">
+      <a href="https://porism-library.org/hardy-orders-infinity-1910/">
+        <span class="visually-hidden"><span lang="en">Orders of Infinity</span>, G. H. Hardy, 1910</span>
+        <span class="spine-text" aria-hidden="true" title="Orders of Infinity"><span class="spine-title">Orders of Infinity</span><span class="spine-by">Hardy</span></span>
+        <span class="spine-foot" aria-hidden="true">1910</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Analysis" data-year="1915" data-author="Whittaker E. T. Whittaker" data-language="English" style="--spine: #3d5a4c; --h: 88%; --w: 4rem;">
+      <a href="https://porism-library.org/whittaker-watson-modern-analysis-1915/">
+        <span class="visually-hidden"><span lang="en">A Course of Modern Analysis</span>, E. T. Whittaker and G. N. Watson, 1915</span>
+        <span class="spine-text" aria-hidden="true" title="A Course of Modern Analysis"><span class="spine-title">Course of Modern Analysis</span><span class="spine-by">Whittaker</span></span>
+        <span class="spine-foot" aria-hidden="true">1915</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Analysis" data-year="1929" data-author="Kellogg Oliver Dimon Kellogg" data-language="English" style="--spine: #7b2d26; --h: 84%; --w: 3.65rem;">
+      <a href="https://porism-library.org/kellogg-foundations-potential-theory-1929/">
+        <span class="visually-hidden"><span lang="en">Foundations of potential theory</span>, Oliver Dimon Kellogg, 1929</span>
+        <span class="spine-text" aria-hidden="true" title="Foundations of potential theory"><span class="spine-title">Foundations of potential theory</span><span class="spine-by">Kellogg</span></span>
+        <span class="spine-foot" aria-hidden="true">1929</span>
+      </a>
+    </li>
+    
+  </ul>
+</section>
+
+<section class="bookcase" id="case-geometry" aria-labelledby="sign-geometry">
+  <h2 class="sign" id="sign-geometry">Geometry and Topology</h2>
+  <ul class="shelves">
+    
+    <li class="spine" data-case="Geometry and Topology" data-year="1886" data-author="Zeuthen H. G. Zeuthen" data-language="German" style="--spine: #3d5a4c; --h: 91%; --w: 4rem;">
+      <a href="https://porism-library.org/zeuthen-lehre-von-den-1886/">
+        <span class="visually-hidden"><span lang="de">Die Lehre von den Kegelschnitten im Altertum</span>, H. G. Zeuthen, 1886</span>
+        <span class="spine-text" aria-hidden="true" title="Die Lehre von den Kegelschnitten im Altertum"><span class="spine-title">Lehre von den Kegelschnitten…</span><span class="spine-by">Zeuthen</span></span>
+        <span class="spine-foot" aria-hidden="true">1886</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Geometry and Topology" data-year="1897" data-author="Archimedes Archimedes" data-language="English" style="--spine: #3d5a4c; --h: 97%; --w: 4rem;">
+      <a href="https://porism-library.org/archimedes-works-archimedes-1897/">
+        <span class="visually-hidden"><span lang="en">The works of Archimedes</span>, Archimedes, 1897</span>
+        <span class="spine-text" aria-hidden="true" title="The works of Archimedes"><span class="spine-title">Works of Archimedes</span><span class="spine-by">Archimedes</span></span>
+        <span class="spine-foot" aria-hidden="true">1897</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Geometry and Topology" data-year="1899" data-author="Hilbert David Hilbert" data-language="German" style="--spine: #8a5a1c; --h: 80%; --w: 3.2333333333333334rem;">
+      <a href="https://porism-library.org/hilbert-grundlagen-1899/">
+        <span class="visually-hidden"><span lang="de">Grundlagen der Geometrie</span>, David Hilbert, 1899</span>
+        <span class="spine-text" aria-hidden="true" title="Grundlagen der Geometrie"><span class="spine-title">Grundlagen der Geometrie</span><span class="spine-by">Hilbert</span></span>
+        <span class="spine-foot" aria-hidden="true">1899</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Geometry and Topology" data-year="1902" data-author="Gauss Karl Friedrich Gauss" data-language="English" style="--spine: #28406e; --h: 89%; --w: 3.2rem;">
+      <a href="https://porism-library.org/gauss-general-investigations-curved-1902/">
+        <span class="visually-hidden"><span lang="en">General Investigations of Curved Surfaces</span>, Karl Friedrich Gauss, 1902</span>
+        <span class="spine-text" aria-hidden="true" title="General Investigations of Curved Surfaces"><span class="spine-title">General Investigations…</span><span class="spine-by">Gauss</span></span>
+        <span class="spine-foot" aria-hidden="true">1902</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Geometry and Topology" data-year="1908" data-author="Euclid Euclid" data-language="English" style="--spine: #5b3a6b; --h: 73%; --w: 4rem;">
+      <a href="https://porism-library.org/euclid-thirteen-books-elements-v1-1908/">
+        <span class="visually-hidden"><span lang="en">The Thirteen Books of Euclid&#39;s Elements, Volume I</span>, Euclid, 1908</span>
+        <span class="spine-text" aria-hidden="true" title="The Thirteen Books of Euclid&#39;s Elements, Volume I"><span class="spine-title">Thirteen Books of Euclid&#39;s…</span><span class="spine-by">Euclid</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">I</span>1908</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Geometry and Topology" data-year="1910" data-author="Veblen Oswald Veblen" data-language="English" style="--spine: #6b2f45; --h: 83%; --w: 3.65rem;">
+      <a href="https://porism-library.org/veblen-young-projective-geometry-1910/">
+        <span class="visually-hidden"><span lang="en">Projective Geometry, Volume I</span>, Oswald Veblen and John Wesley Young, 1910</span>
+        <span class="spine-text" aria-hidden="true" title="Projective Geometry, Volume I"><span class="spine-title">Projective Geometry</span><span class="spine-by">Veblen</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">I</span>1910</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Geometry and Topology" data-year="1925" data-author="Descartes René Descartes" data-language="English" style="--spine: #28406e; --h: 83%; --w: 3.2rem;">
+      <a href="https://porism-library.org/descartes-geometry-1925/">
+        <span class="visually-hidden"><span lang="en">The Geometry of René Descartes</span>, René Descartes, 1925</span>
+        <span class="spine-text" aria-hidden="true" title="The Geometry of René Descartes"><span class="spine-title">Geometry of René Descartes</span><span class="spine-by">Descartes</span></span>
+        <span class="spine-foot" aria-hidden="true">1925</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Geometry and Topology" data-year="1930" data-author="Lefschetz Solomon Lefschetz" data-language="English" style="--spine: #28406e; --h: 88%; --w: 3.4rem;">
+      <a href="https://porism-library.org/lefschetz-topology-1930/">
+        <span class="visually-hidden"><span lang="en">Topology</span>, Solomon Lefschetz, 1930</span>
+        <span class="spine-text" aria-hidden="true" title="Topology"><span class="spine-title">Topology</span><span class="spine-by">Lefschetz</span></span>
+        <span class="spine-foot" aria-hidden="true">1930</span>
+      </a>
+    </li>
+    
+  </ul>
+</section>
+
+<section class="bookcase" id="case-physics" aria-labelledby="sign-physics">
+  <h2 class="sign" id="sign-physics">Mathematical Physics</h2>
+  <ul class="shelves">
+    
+    <li class="spine" data-case="Mathematical Physics" data-year="1822" data-author="Fourier Joseph Fourier" data-language="French" style="--spine: #28406e; --h: 88%; --w: 3.4rem;">
+      <a href="https://porism-library.org/fourier-theorie-analytique-chaleur-1822/">
+        <span class="visually-hidden"><span lang="fr">Théorie analytique de la chaleur</span>, Joseph Fourier, 1822</span>
+        <span class="spine-text" aria-hidden="true" title="Théorie analytique de la chaleur"><span class="spine-title">Théorie analytique…</span><span class="spine-by">Fourier</span></span>
+        <span class="spine-foot" aria-hidden="true">1822</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Mathematical Physics" data-year="1846" data-author="Newton Isaac Newton" data-language="English" style="--spine: #8a5a1c; --h: 80%; --w: 4rem;">
+      <a href="https://porism-library.org/newton-principia-1846/">
+        <span class="visually-hidden"><span lang="en">Newton&#39;s Principia: The Mathematical Principles of Natural Philosophy</span>, Isaac Newton, 1846 (17 of 43 entries listed)</span>
+        <span class="ribbon"></span><span class="spine-text" aria-hidden="true" title="Newton&#39;s Principia: The Mathematical Principles of Natural Philosophy (17 of 43 entries listed)"><span class="spine-title">Newton&#39;s Principia…</span><span class="spine-by">Newton</span></span>
+        <span class="spine-foot" aria-hidden="true">1846</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Mathematical Physics" data-year="1873" data-author="Maxwell James Clerk Maxwell" data-language="English" style="--spine: #2f5d3a; --h: 74%; --w: 4rem;">
+      <a href="https://porism-library.org/maxwell-treatise-electricity-magnetism-1873/">
+        <span class="visually-hidden"><span lang="en">A treatise on electricity and magnetism</span>, James Clerk Maxwell, 1873</span>
+        <span class="spine-text" aria-hidden="true" title="A treatise on electricity and magnetism"><span class="spine-title">Treatise on electricity…</span><span class="spine-by">Maxwell</span></span>
+        <span class="spine-foot" aria-hidden="true">1873</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Mathematical Physics" data-year="1902" data-author="Gibbs J. Willard Gibbs" data-language="English" style="--spine: #1f4e5f; --h: 94%; --w: 3.8166666666666664rem;">
+      <a href="https://porism-library.org/gibbs-elementary-principles-statistical-1902/">
+        <span class="visually-hidden"><span lang="en">Elementary principles in statistical mechanics</span>, J. Willard Gibbs, 1902</span>
+        <span class="spine-text" aria-hidden="true" title="Elementary principles in statistical mechanics"><span class="spine-title">Elementary principles…</span><span class="spine-by">Gibbs</span></span>
+        <span class="spine-foot" aria-hidden="true">1902</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Mathematical Physics" data-year="1914" data-author="Galilei Galileo Galilei" data-language="English" style="--spine: #1f4e5f; --h: 77%; --w: 3.3166666666666664rem;">
+      <a href="https://porism-library.org/galilei-dialogues-concerning-two-1914/">
+        <span class="visually-hidden"><span lang="en">Dialogues Concerning Two New Sciences</span>, Galileo Galilei, 1914</span>
+        <span class="spine-text" aria-hidden="true" title="Dialogues Concerning Two New Sciences"><span class="spine-title">Dialogues Concerning Two…</span><span class="spine-by">Galilei</span></span>
+        <span class="spine-foot" aria-hidden="true">1914</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Mathematical Physics" data-year="1922" data-author="Richardson Lewis F. Richardson" data-language="English" style="--spine: #5b3a6b; --h: 76%; --w: 3.9rem;">
+      <a href="https://porism-library.org/richardson-weather-prediction-by-1922/">
+        <span class="visually-hidden"><span lang="en">Weather prediction by numerical process</span>, Lewis F. Richardson, 1922</span>
+        <span class="spine-text" aria-hidden="true" title="Weather prediction by numerical process"><span class="spine-title">Weather prediction…</span><span class="spine-by">Richardson</span></span>
+        <span class="spine-foot" aria-hidden="true">1922</span>
+      </a>
+    </li>
+    
+  </ul>
+</section>
+
+<section class="bookcase" id="case-applied" aria-labelledby="sign-applied">
+  <h2 class="sign" id="sign-applied">Probability and Applied Mathematics</h2>
+  <ul class="shelves">
+    
+    <li class="spine" data-case="Probability and Applied Mathematics" data-year="1900" data-author="Bachelier L. Bachelier" data-language="French" style="--spine: #5b3a6b; --h: 85%; --w: 3.2rem;">
+      <a href="https://porism-library.org/bachelier-theorie-speculation-1900/">
+        <span class="visually-hidden"><span lang="fr">Théorie de la spéculation</span>, L. Bachelier, 1900</span>
+        <span class="spine-text" aria-hidden="true" title="Théorie de la spéculation"><span class="spine-title">Théorie de la spéculation</span><span class="spine-by">Bachelier</span></span>
+        <span class="spine-foot" aria-hidden="true">1900</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Probability and Applied Mathematics" data-year="1917" data-author="Thompson D&#39;Arcy Wentworth Thompson" data-language="English" style="--spine: #7b2d26; --h: 77%; --w: 4rem;">
+      <a href="https://porism-library.org/thompson-growth-form-1917/">
+        <span class="visually-hidden"><span lang="en">On growth and form</span>, D&#39;Arcy Wentworth Thompson, 1917</span>
+        <span class="spine-text" aria-hidden="true" title="On growth and form"><span class="spine-title">On growth and form</span><span class="spine-by">Thompson</span></span>
+        <span class="spine-foot" aria-hidden="true">1917</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Probability and Applied Mathematics" data-year="1921" data-author="Keynes John Maynard Keynes" data-language="English" style="--spine: #1f4e5f; --h: 91%; --w: 4rem;">
+      <a href="https://porism-library.org/keynes-treatise-probability-1921/">
+        <span class="visually-hidden"><span lang="en">A treatise on probability</span>, John Maynard Keynes, 1921 (19 of 42 entries listed)</span>
+        <span class="ribbon"></span><span class="spine-text" aria-hidden="true" title="A treatise on probability (19 of 42 entries listed)"><span class="spine-title">Treatise on probability</span><span class="spine-by">Keynes</span></span>
+        <span class="spine-foot" aria-hidden="true">1921</span>
+      </a>
+    </li>
+    
+  </ul>
+</section>
+
+<section class="bookcase" id="case-journals" aria-labelledby="sign-journals">
+  <h2 class="sign" id="sign-journals">Journals</h2>
+  <ul class="shelves">
+    
+    <li class="spine" data-case="Journals" data-year="1903" data-author="" data-language="French" style="--spine: #2f5d3a; --h: 99%; --w: 4rem;">
+      <a href="https://porism-library.org/acta-mathematica-1903-v27/">
+        <span class="visually-hidden"><span lang="fr">Acta Mathematica, Volume 27</span>, 1903</span>
+        <span class="spine-text" aria-hidden="true" title="Acta Mathematica, Volume 27"><span class="spine-title">Acta Mathematica</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">27</span>1903</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1905" data-author="" data-language="German" style="--spine: #5b3a6b; --h: 92%; --w: 3.65rem;">
+      <a href="https://porism-library.org/annalen-der-physik-1905-v17-5/">
+        <span class="visually-hidden"><span lang="de">Annalen der Physik, Fourth Series, Volume 17, Number 5</span>, 1905</span>
+        <span class="spine-text" aria-hidden="true" title="Annalen der Physik, Fourth Series, Volume 17, Number 5"><span class="spine-title">Annalen der Physik</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">17</span>1905</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1912" data-author="" data-language="English" style="--spine: #28406e; --h: 87%; --w: 4rem;">
+      <a href="https://porism-library.org/annals-of-mathematics-1912-v14/">
+        <span class="visually-hidden"><span lang="en">Annals of Mathematics, Second Series, Volume 14</span>, 1912</span>
+        <span class="spine-text" aria-hidden="true" title="Annals of Mathematics, Second Series, Volume 14"><span class="spine-title">Annals of Mathematics</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">14</span>1912</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1895" data-author="" data-language="German" style="--spine: #3d5a4c; --h: 80%; --w: 4rem;">
+      <a href="https://porism-library.org/mathematische-annalen-1895-v46/">
+        <span class="visually-hidden"><span lang="de">Mathematische Annalen, Volume 46</span>, 1895</span>
+        <span class="spine-text" aria-hidden="true" title="Mathematische Annalen, Volume 46"><span class="spine-title">Mathematische Annalen</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">46</span>1895</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1897" data-author="" data-language="German" style="--spine: #3d5a4c; --h: 80%; --w: 4rem;">
+      <a href="https://porism-library.org/mathematische-annalen-1897-v49/">
+        <span class="visually-hidden"><span lang="de">Mathematische Annalen, Volume 49</span>, 1897</span>
+        <span class="spine-text" aria-hidden="true" title="Mathematische Annalen, Volume 49"><span class="spine-title">Mathematische Annalen</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">49</span>1897</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1910" data-author="" data-language="German" style="--spine: #3d5a4c; --h: 80%; --w: 4rem;">
+      <a href="https://porism-library.org/mathematische-annalen-1910-v69/">
+        <span class="visually-hidden"><span lang="de">Mathematische Annalen, Volume 69</span>, 1910</span>
+        <span class="spine-text" aria-hidden="true" title="Mathematische Annalen, Volume 69"><span class="spine-title">Mathematische Annalen</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">69</span>1910</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1916" data-author="" data-language="German" style="--spine: #3d5a4c; --h: 80%; --w: 3.2333333333333334rem;">
+      <a href="https://porism-library.org/mathematische-annalen-1916-v77-3/">
+        <span class="visually-hidden"><span lang="de">Mathematische Annalen, Volume 77, Number 3</span>, 1916</span>
+        <span class="spine-text" aria-hidden="true" title="Mathematische Annalen, Volume 77, Number 3"><span class="spine-title">Mathematische Annalen</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">77</span>1916</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1918" data-author="" data-language="German" style="--spine: #3d5a4c; --h: 80%; --w: 3.2333333333333334rem;">
+      <a href="https://porism-library.org/mathematische-annalen-1918-v79-1-2/">
+        <span class="visually-hidden"><span lang="de">Mathematische Annalen, Volume 79, Numbers 1 and 2</span>, 1918</span>
+        <span class="spine-text" aria-hidden="true" title="Mathematische Annalen, Volume 79, Numbers 1 and 2"><span class="spine-title">Mathematische Annalen</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">79</span>1918</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1921" data-author="" data-language="German" style="--spine: #3d5a4c; --h: 80%; --w: 4rem;">
+      <a href="https://porism-library.org/mathematische-annalen-1921-v83/">
+        <span class="visually-hidden"><span lang="de">Mathematische Annalen, Volume 83</span>, 1921 (2 of 22 articles listed)</span>
+        <span class="ribbon"></span><span class="spine-text" aria-hidden="true" title="Mathematische Annalen, Volume 83 (2 of 22 articles listed)"><span class="spine-title">Mathematische Annalen</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">83</span>1921</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1921" data-author="" data-language="German" style="--spine: #3d5a4c; --h: 80%; --w: 4rem;">
+      <a href="https://porism-library.org/mathematische-annalen-1921-v84/">
+        <span class="visually-hidden"><span lang="de">Mathematische Annalen, Volume 84</span>, 1921</span>
+        <span class="spine-text" aria-hidden="true" title="Mathematische Annalen, Volume 84"><span class="spine-title">Mathematische Annalen</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">84</span>1921</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1928" data-author="" data-language="German" style="--spine: #3d5a4c; --h: 80%; --w: 4rem;">
+      <a href="https://porism-library.org/mathematische-annalen-1928-v100/">
+        <span class="visually-hidden"><span lang="de">Mathematische Annalen, Volume 100</span>, 1928</span>
+        <span class="spine-text" aria-hidden="true" title="Mathematische Annalen, Volume 100"><span class="spine-title">Mathematische Annalen</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">100</span>1928</span>
+      </a>
+    </li>
+    
+    <li class="spine" data-case="Journals" data-year="1918" data-author="" data-language="German" style="--spine: #3d5a4c; --h: 84%; --w: 4rem;">
+      <a href="https://porism-library.org/nachrichten-von-der-gesellschaft-der-wissenschaften-1918/">
+        <span class="visually-hidden"><span lang="de">Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse, 1918</span>, 1918 (1 of 33 articles listed)</span>
+        <span class="ribbon"></span><span class="spine-text" aria-hidden="true" title="Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse, 1918 (1 of 33 articles listed)"><span class="spine-title">Nachrichten…</span></span>
+        <span class="spine-foot" aria-hidden="true"><span class="spine-vol">1918</span>1918</span>
+      </a>
+    </li>
+    
+  </ul>
+</section>
+
+</div>
+<script src="/assets/stacks.js" defer></script>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Porism lists editions hosted elsewhere and hosts no scans. Catalog data is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>: download it as <a href="/catalog.json">JSON</a> or <a href="/catalog.csv">CSV</a>.</p>
+      <p><a href="https://github.com/porism-library/porism-catalog">Source on GitHub</a> · <a href="/queue/">Work queue</a> · <a href="/feed.xml">Feed of new editions</a> · <a href="/about/#takedown">Rights and takedown</a>
+       · <a rel="me" href="https://mathstodon.xyz/@porism">Mathstodon</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    /* Menus open and close by themselves; this closes them on Esc, on a click elsewhere, and when focus moves on. */
+    (() => {
+      const menus = [...document.querySelectorAll(".site-header details")];
+      const close = (keep) => menus.forEach((m) => { if (m !== keep) m.open = false; });
+      menus.forEach((m) => m.addEventListener("toggle", () => { if (m.open) close(m); }));
+      document.addEventListener("click", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("focusin", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("keydown", (e) => {
+        const open = e.key === "Escape" && menus.find((m) => m.open);
+        if (!open) return;
+        if (open.contains(document.activeElement)) open.querySelector("summary").focus();
+        open.open = false;
+      });
+    })();
+  </script>
+  <script>
+    /* Theme toggle: Auto (follow the system), Light, Dark. */
+    (() => {
+      const btn = document.getElementById("theme-toggle");
+      const order = ["auto", "light", "dark"];
+      const label = { auto: "Auto", light: "Light", dark: "Dark" };
+      let current = document.documentElement.dataset.theme || "auto";
+      const show = () => { btn.textContent = `Theme: ${label[current]}`; btn.title = "Switch between automatic, light and dark colors"; };
+      show();
+      btn.addEventListener("click", () => {
+        current = order[(order.indexOf(current) + 1) % order.length];
+        if (current === "auto") delete document.documentElement.dataset.theme;
+        else document.documentElement.dataset.theme = current;
+        try { current === "auto" ? localStorage.removeItem("porism-theme") : localStorage.setItem("porism-theme", current); } catch (e) {}
+        show();
+      });
+    })();
+  </script>
+  
+</body>
+</html>

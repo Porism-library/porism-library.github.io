@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Porism: newly listed editions</title>
+  <subtitle>A catalog of reviewed PreTeXt editions of public-domain and openly licensed mathematics, and the queue of books waiting to be converted.</subtitle>
+  <link href="https://porism-library.org/feed.xml" rel="self"/>
+  <link href="https://porism-library.org/"/>
+  <id>https://porism-library.github.io/porism-catalog/</id>
+  <updated>2026-12-31T00:00:00.000Z</updated>
+  <entry>
+    <title>Bernhard Riemann&#39;s Gesammelte mathematische Werke und wissenschaftlicher Nachlass</title>
+    <link href="https://porism-library.org/books/riemann-gesammelte-mathematische-werke-1892/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/riemann-gesammelte-mathematische-werke-1892/</id>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <summary>Bernhard Riemann, 1892. 49 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Newton&#39;s Principia: The Mathematical Principles of Natural Philosophy</title>
+    <link href="https://porism-library.org/books/newton-principia-1846/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/newton-principia-1846/</id>
+    <updated>2026-12-31T00:00:00.000Z</updated>
+    <summary>Isaac Newton, 1846. 17 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Dialogues Concerning Two New Sciences</title>
+    <link href="https://porism-library.org/books/galilei-dialogues-concerning-two-1914/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/galilei-dialogues-concerning-two-1914/</id>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Galileo Galilei, 1914. 11 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Elements of Algebra</title>
+    <link href="https://porism-library.org/books/euler-elements-algebra-1822/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/euler-elements-algebra-1822/</id>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Leonhard Euler, 1822. 9 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>The Geometry of René Descartes</title>
+    <link href="https://porism-library.org/books/descartes-geometry-1925/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/descartes-geometry-1925/</id>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>René Descartes, 1925. 6 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Mathematische Annalen, Volume 83</title>
+    <link href="https://porism-library.org/books/mathematische-annalen-1921-v83/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/mathematische-annalen-1921-v83/</id>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>, 1921. 2 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse, 1918</title>
+    <link href="https://porism-library.org/books/nachrichten-von-der-gesellschaft-der-wissenschaften-1918/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/nachrichten-von-der-gesellschaft-der-wissenschaften-1918/</id>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>, 1918. 1 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Stetigkeit und irrationale Zahlen</title>
+    <link href="https://porism-library.org/books/dedekind-stetigkeit-1892/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/dedekind-stetigkeit-1892/</id>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Richard Dedekind, 1892. 9 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>The Thirteen Books of Euclid&#39;s Elements, Volume I</title>
+    <link href="https://porism-library.org/books/euclid-thirteen-books-elements-v1-1908/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/euclid-thirteen-books-elements-v1-1908/</id>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Euclid, 1908. 21 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>The algebraic theory of modular systems</title>
+    <link href="https://porism-library.org/books/macaulay-algebraic-theory-modular-1916/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/macaulay-algebraic-theory-modular-1916/</id>
+    <updated>2026-12-29T00:00:00.000Z</updated>
+    <summary>F. S. Macaulay, 1916. 9 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>General Investigations of Curved Surfaces</title>
+    <link href="https://porism-library.org/books/gauss-general-investigations-curved-1902/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/gauss-general-investigations-curved-1902/</id>
+    <updated>2026-12-29T00:00:00.000Z</updated>
+    <summary>Karl Friedrich Gauss, 1902. 8 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>A treatise on probability</title>
+    <link href="https://porism-library.org/books/keynes-treatise-probability-1921/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/keynes-treatise-probability-1921/</id>
+    <updated>2026-12-29T00:00:00.000Z</updated>
+    <summary>John Maynard Keynes, 1921. 19 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Acta Mathematica, Volume 27</title>
+    <link href="https://porism-library.org/books/acta-mathematica-1903-v27/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/acta-mathematica-1903-v27/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>, 1903. 24 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>A Course of Pure Mathematics</title>
+    <link href="https://porism-library.org/books/hardy-course-pure-mathematics-1908/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/hardy-course-pure-mathematics-1908/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>G. H. Hardy, 1908. 14 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Foundations of potential theory</title>
+    <link href="https://porism-library.org/books/kellogg-foundations-potential-theory-1929/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/kellogg-foundations-potential-theory-1929/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Oliver Dimon Kellogg, 1929. 15 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Grundzüge der Mengenlehre</title>
+    <link href="https://porism-library.org/books/hausdorff-grundzuge-mengenlehre-1914/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/hausdorff-grundzuge-mengenlehre-1914/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Felix Hausdorff, 1914. 13 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>An investigation of the laws of thought</title>
+    <link href="https://porism-library.org/books/boole-investigation-laws-thought-1854/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/boole-investigation-laws-thought-1854/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>George Boole, 1854. 25 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Die Lehre von den Kegelschnitten im Altertum</title>
+    <link href="https://porism-library.org/books/zeuthen-lehre-von-den-1886/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/zeuthen-lehre-von-den-1886/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>H. G. Zeuthen, 1886. 25 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Mathematische Annalen, Volume 46</title>
+    <link href="https://porism-library.org/books/mathematische-annalen-1895-v46/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/mathematische-annalen-1895-v46/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>, 1895. 33 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Mathematische Annalen, Volume 49</title>
+    <link href="https://porism-library.org/books/mathematische-annalen-1897-v49/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/mathematische-annalen-1897-v49/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>, 1897. 30 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Mathematische Annalen, Volume 77, Number 3</title>
+    <link href="https://porism-library.org/books/mathematische-annalen-1916-v77-3/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/mathematische-annalen-1916-v77-3/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>, 1916. 10 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Mathematische Annalen, Volume 79, Numbers 1 and 2</title>
+    <link href="https://porism-library.org/books/mathematische-annalen-1918-v79-1-2/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/mathematische-annalen-1918-v79-1-2/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>, 1918. 10 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Mathematische Annalen, Volume 84</title>
+    <link href="https://porism-library.org/books/mathematische-annalen-1921-v84/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/mathematische-annalen-1921-v84/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>, 1921. 22 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Théorie analytique de la chaleur</title>
+    <link href="https://porism-library.org/books/fourier-theorie-analytique-chaleur-1822/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/fourier-theorie-analytique-chaleur-1822/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Joseph Fourier, 1822. 12 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Weather prediction by numerical process</title>
+    <link href="https://porism-library.org/books/richardson-weather-prediction-by-1922/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/richardson-weather-prediction-by-1922/</id>
+    <updated>2026-12-27T00:00:00.000Z</updated>
+    <summary>Lewis F. Richardson, 1922. 18 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Elementary principles in statistical mechanics</title>
+    <link href="https://porism-library.org/books/gibbs-elementary-principles-statistical-1902/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/gibbs-elementary-principles-statistical-1902/</id>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>J. Willard Gibbs, 1902. 17 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Mathematische Annalen, Volume 69</title>
+    <link href="https://porism-library.org/books/mathematische-annalen-1910-v69/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/mathematische-annalen-1910-v69/</id>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>, 1910. 30 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Mathematische Annalen, Volume 100</title>
+    <link href="https://porism-library.org/books/mathematische-annalen-1928-v100/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/mathematische-annalen-1928-v100/</id>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>, 1928. 37 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>On growth and form</title>
+    <link href="https://porism-library.org/books/thompson-growth-form-1917/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/thompson-growth-form-1917/</id>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>D&#39;Arcy Wentworth Thompson, 1917. 20 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Théorie de la spéculation</title>
+    <link href="https://porism-library.org/books/bachelier-theorie-speculation-1900/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/bachelier-theorie-speculation-1900/</id>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>L. Bachelier, 1900. 7 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>A treatise on electricity and magnetism</title>
+    <link href="https://porism-library.org/books/maxwell-treatise-electricity-magnetism-1873/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/maxwell-treatise-electricity-magnetism-1873/</id>
+    <updated>2026-12-26T00:00:00.000Z</updated>
+    <summary>James Clerk Maxwell, 1873. 32 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Principia Mathematica, Volume III</title>
+    <link href="https://porism-library.org/books/whitehead-russell-principia-mathematica-v3-1927/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/whitehead-russell-principia-mathematica-v3-1927/</id>
+    <updated>2026-12-25T00:00:00.000Z</updated>
+    <summary>Alfred North Whitehead and Bertrand Russell, 1927. 70 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Grundlagen der Geometrie</title>
+    <link href="https://porism-library.org/books/hilbert-grundlagen-1899/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/hilbert-grundlagen-1899/</id>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>David Hilbert, 1899. 10 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Topology</title>
+    <link href="https://porism-library.org/books/lefschetz-topology-1930/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/lefschetz-topology-1930/</id>
+    <updated>2026-12-24T00:00:00.000Z</updated>
+    <summary>Solomon Lefschetz, 1930. 12 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Principia Mathematica, Volume I</title>
+    <link href="https://porism-library.org/books/whitehead-russell-principia-mathematica-v1-1925/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/whitehead-russell-principia-mathematica-v1-1925/</id>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Alfred North Whitehead and Bertrand Russell, 1925. 88 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Principia Mathematica, Volume II</title>
+    <link href="https://porism-library.org/books/whitehead-russell-principia-mathematica-v2-1927/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/whitehead-russell-principia-mathematica-v2-1927/</id>
+    <updated>2026-12-23T00:00:00.000Z</updated>
+    <summary>Alfred North Whitehead and Bertrand Russell, 1927. 90 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Disquisitiones Arithmeticae</title>
+    <link href="https://porism-library.org/books/gauss-disquisitiones-1801/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/gauss-disquisitiones-1801/</id>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>Carl Friedrich Gauss, 1801. 13 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>History of the theory of numbers</title>
+    <link href="https://porism-library.org/books/dickson-history-theory-numbers-1919/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/dickson-history-theory-numbers-1919/</id>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>Leonard Eugene Dickson, 1919. 23 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>The works of Archimedes</title>
+    <link href="https://porism-library.org/books/archimedes-works-archimedes-1897/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/archimedes-works-archimedes-1897/</id>
+    <updated>2026-12-22T00:00:00.000Z</updated>
+    <summary>Archimedes, 1897. 25 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Annalen der Physik, Fourth Series, Volume 17, Number 5</title>
+    <link href="https://porism-library.org/books/annalen-der-physik-1905-v17-5/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/annalen-der-physik-1905-v17-5/</id>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>, 1905. 15 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Annals of Mathematics, Second Series, Volume 14</title>
+    <link href="https://porism-library.org/books/annals-of-mathematics-1912-v14/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/annals-of-mathematics-1912-v14/</id>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>, 1912. 21 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>A Course of Modern Analysis</title>
+    <link href="https://porism-library.org/books/whittaker-watson-modern-analysis-1915/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/whittaker-watson-modern-analysis-1915/</id>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>E. T. Whittaker and G. N. Watson, 1915. 30 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>An Elementary Course of Infinitesimal Calculus</title>
+    <link href="https://porism-library.org/books/lamb-infinitesimal-calculus-1902/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/lamb-infinitesimal-calculus-1902/</id>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>Horace Lamb, 1902. 17 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Leçons sur l&#39;intégration et la recherche des fonctions primitives</title>
+    <link href="https://porism-library.org/books/lebesgue-integration-1904/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/lebesgue-integration-1904/</id>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>Henri Lebesgue, 1904. 11 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Linear Groups</title>
+    <link href="https://porism-library.org/books/dickson-linear-groups-1901/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/dickson-linear-groups-1901/</id>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>Leonard Eugene Dickson, 1901. 27 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Projective Geometry, Volume I</title>
+    <link href="https://porism-library.org/books/veblen-young-projective-geometry-1910/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/veblen-young-projective-geometry-1910/</id>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>Oswald Veblen and John Wesley Young, 1910. 15 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>A Short Table of Integrals</title>
+    <link href="https://porism-library.org/books/peirce-table-of-integrals-1910/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/peirce-table-of-integrals-1910/</id>
+    <updated>2026-12-21T00:00:00.000Z</updated>
+    <summary>B. O. Peirce, 1910. 11 entries listed.</summary>
+  </entry>
+  <entry>
+    <title>Orders of Infinity</title>
+    <link href="https://porism-library.org/books/hardy-orders-infinity-1910/"/>
+    <id>https://porism-library.github.io/porism-catalog/books/hardy-orders-infinity-1910/</id>
+    <updated>2026-12-20T00:00:00.000Z</updated>
+    <summary>G. H. Hardy, 1910. 11 entries listed.</summary>
+  </entry>
+</feed>

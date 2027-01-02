@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Apply the saved theme before the page paints, so it never flashes. */
+    try { const t = localStorage.getItem("porism-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <title>Search · Porism</title>
+  <meta name="description" content="A catalog of reviewed PreTeXt editions of public-domain and openly licensed mathematics, and the queue of books waiting to be converted.">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Newly listed editions" href="/feed.xml">
+  
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-name">Porism</span><span class="brand-tag">Classic mathematics, made accessible</span></a>
+      
+
+<nav aria-label="Site">
+  <ul class="menu">
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary class="here">Library</summary>
+        <ul>
+          
+          <li><a href="/browse/">Browse</a></li>
+          
+          <li><a href="/search/" aria-current="page">Search</a></li>
+          
+          <li><a href="/stacks/">The Stacks</a></li>
+          
+          <li><a href="/wanted/">Wanted</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Contribute</summary>
+        <ul>
+          
+          <li><a href="/contribute/">Ways to contribute</a></li>
+          
+          <li><a href="/lend-your-ai/">Lend your AI</a></li>
+          
+          <li><a href="/build-on/">Build on our books</a></li>
+          
+          <li><a href="/queue/">Work queue</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    <li><a href="/docs/">Docs</a></li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>About</summary>
+        <ul>
+          
+          <li><a href="/about/">About Porism</a></li>
+          
+          <li><a href="/how-it-works/">How it works</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    <li><button type="button" class="theme-toggle" id="theme-toggle" aria-live="polite">Theme: Auto</button></li>
+  </ul>
+</nav>
+
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Search</h1>
+<p>Search titles, authors, chapter titles and subjects. Filters narrow by status, subject, language, decade and type.</p>
+<div id="search" class="search-box"></div>
+<noscript><p>Search needs JavaScript. You can <a href="/browse/">browse every volume</a> instead.</p></noscript>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Porism lists editions hosted elsewhere and hosts no scans. Catalog data is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>: download it as <a href="/catalog.json">JSON</a> or <a href="/catalog.csv">CSV</a>.</p>
+      <p><a href="https://github.com/porism-library/porism-catalog">Source on GitHub</a> · <a href="/queue/">Work queue</a> · <a href="/feed.xml">Feed of new editions</a> · <a href="/about/#takedown">Rights and takedown</a>
+       · <a rel="me" href="https://mathstodon.xyz/@porism">Mathstodon</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    /* Menus open and close by themselves; this closes them on Esc, on a click elsewhere, and when focus moves on. */
+    (() => {
+      const menus = [...document.querySelectorAll(".site-header details")];
+      const close = (keep) => menus.forEach((m) => { if (m !== keep) m.open = false; });
+      menus.forEach((m) => m.addEventListener("toggle", () => { if (m.open) close(m); }));
+      document.addEventListener("click", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("focusin", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("keydown", (e) => {
+        const open = e.key === "Escape" && menus.find((m) => m.open);
+        if (!open) return;
+        if (open.contains(document.activeElement)) open.querySelector("summary").focus();
+        open.open = false;
+      });
+    })();
+  </script>
+  <script>
+    /* Theme toggle: Auto (follow the system), Light, Dark. */
+    (() => {
+      const btn = document.getElementById("theme-toggle");
+      const order = ["auto", "light", "dark"];
+      const label = { auto: "Auto", light: "Light", dark: "Dark" };
+      let current = document.documentElement.dataset.theme || "auto";
+      const show = () => { btn.textContent = `Theme: ${label[current]}`; btn.title = "Switch between automatic, light and dark colors"; };
+      show();
+      btn.addEventListener("click", () => {
+        current = order[(order.indexOf(current) + 1) % order.length];
+        if (current === "auto") delete document.documentElement.dataset.theme;
+        else document.documentElement.dataset.theme = current;
+        try { current === "auto" ? localStorage.removeItem("porism-theme") : localStorage.setItem("porism-theme", current); } catch (e) {}
+        show();
+      });
+    })();
+  </script>
+  
+  <script src="/pagefind/pagefind-ui.js"></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      const ui = new PagefindUI({
+        element: "#search",
+        showSubResults: false,
+        showImages: false,
+        resetStyles: false,
+        openFilters: ["Status", "Subject"],
+        translations: { placeholder: "Search titles, authors, subjects" },
+        // Show each record's tidy summary instead of a run of page text.
+        processResult: (result) => {
+          if (result.meta && result.meta.summary) {
+            result.excerpt = result.meta.summary.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+            delete result.meta.summary; // otherwise it also shows as a tag under the result
+          }
+          return result;
+        }
+      });
+      const q = new URLSearchParams(location.search).get("q");
+      if (q) ui.triggerSearch(q);
+    });
+  </script>
+  
+</body>
+</html>

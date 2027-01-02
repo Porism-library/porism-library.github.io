@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Porism blog</title>
+  <link href="https://porism-library.org/blog/feed.xml" rel="self"/>
+  <link href="https://porism-library.org/blog/"/>
+  <id>tag:porism-library.github.io,2026:blog</id>
+  <updated>2026-12-25T00:00:00.000Z</updated>
+</feed>

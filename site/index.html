@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Apply the saved theme before the page paints, so it never flashes. */
+    try { const t = localStorage.getItem("porism-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <title>Porism</title>
+  <meta name="description" content="A catalog of reviewed PreTeXt editions of public-domain and openly licensed mathematics, and the queue of books waiting to be converted.">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Newly listed editions" href="/feed.xml">
+  
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-name">Porism</span><span class="brand-tag">Classic mathematics, made accessible</span></a>
+      
+
+<nav aria-label="Site">
+  <ul class="menu">
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Library</summary>
+        <ul>
+          
+          <li><a href="/browse/">Browse</a></li>
+          
+          <li><a href="/search/">Search</a></li>
+          
+          <li><a href="/stacks/">The Stacks</a></li>
+          
+          <li><a href="/wanted/">Wanted</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Contribute</summary>
+        <ul>
+          
+          <li><a href="/contribute/">Ways to contribute</a></li>
+          
+          <li><a href="/lend-your-ai/">Lend your AI</a></li>
+          
+          <li><a href="/build-on/">Build on our books</a></li>
+          
+          <li><a href="/queue/">Work queue</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    <li><a href="/docs/">Docs</a></li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>About</summary>
+        <ul>
+          
+          <li><a href="/about/">About Porism</a></li>
+          
+          <li><a href="/how-it-works/">How it works</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    <li><button type="button" class="theme-toggle" id="theme-toggle" aria-live="polite">Theme: Auto</button></li>
+  </ul>
+</nav>
+
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero">
+  <div class="hero-top">
+  <h1 class="logo"><canvas id="porism-logo" aria-hidden="true"></canvas><span class="logo-text">Porism</span></h1>
+  <img class="mascot" src="/assets/img/theon-wave-left.svg" width="255" height="400" alt="Theon, the library's robot, in a green eyeshade, waving">
+  <p class="lede">Classic mathematics in an accessible form. Porism turns public-domain books and journal volumes into <a href="https://pretextbook.org">PreTeXt</a> editions that screen readers can parse, that reflow on any screen, and that you can search and quote. Their figures are being redrawn as accessible <a href="https://prefigure.org">PreFigure</a> diagrams.</p>
+  <p class="cta">
+    <a class="button" href="#shelf-h">Start reading</a>
+    <a class="button button-quiet" href="/contribute/">Help convert a book</a>
+  </p>
+  </div>
+  <div id="search" class="search-box"></div>
+  
+</section>
+
+<section aria-labelledby="shelf-h">
+  <h2 id="shelf-h">From the shelf</h2>
+  
+  <div class="stacks">
+    <ul class="shelf" aria-label="Newest editions">
+      
+      <li class="spine" style="--spine: #1f4e5f; --h: 88%; --w: 4rem;">
+        <a href="https://porism-library.org/euler-elements-algebra-1822/" title="Elements of Algebra (9 of 97 entries listed)">
+          <span class="ribbon"></span><span class="spine-text"><span class="spine-title" lang="en">Elements of Algebra</span><span class="spine-by">Euler</span></span>
+          <span class="spine-foot">1822</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #2f5d3a; --h: 75%; --w: 4rem;">
+        <a href="https://porism-library.org/newton-principia-1846/" title="Newton&#39;s Principia: The Mathematical Principles of Natural Philosophy (17 of 43 entries listed)">
+          <span class="ribbon"></span><span class="spine-text"><span class="spine-title" lang="en">Newton&#39;s Principia:…</span><span class="spine-by">Newton</span></span>
+          <span class="spine-foot">1846</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #7b2d26; --h: 75%; --w: 4rem;">
+        <a href="https://porism-library.org/riemann-gesammelte-mathematische-werke-1892/" title="Bernhard Riemann&#39;s Gesammelte mathematische Werke und wissenschaftlicher Nachlass">
+          <span class="spine-text"><span class="spine-title" lang="de">Bernhard Riemann&#39;s Gesammelte…</span><span class="spine-by">Riemann</span></span>
+          <span class="spine-foot">1892</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #2f5d3a; --h: 99%; --w: 3.15rem;">
+        <a href="https://porism-library.org/dedekind-stetigkeit-1892/" title="Stetigkeit und irrationale Zahlen">
+          <span class="spine-text"><span class="spine-title" lang="de">Stetigkeit und irrationale…</span><span class="spine-by">Dedekind</span></span>
+          <span class="spine-foot">1892</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #7b2d26; --h: 73%; --w: 3.0666666666666664rem;">
+        <a href="https://porism-library.org/gauss-general-investigations-curved-1902/" title="General Investigations of Curved Surfaces">
+          <span class="spine-text"><span class="spine-title" lang="en">General Investigations of Curved…</span><span class="spine-by">Gauss</span></span>
+          <span class="spine-foot">1902</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #1f4e5f; --h: 74%; --w: 4rem;">
+        <a href="https://porism-library.org/acta-mathematica-1903-v27/" title="Acta Mathematica, Volume 27">
+          <span class="spine-text"><span class="spine-title" lang="fr">Acta Mathematica</span></span>
+          <span class="spine-foot">1903</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #28406e; --h: 86%; --w: 4rem;">
+        <a href="https://porism-library.org/euclid-thirteen-books-elements-v1-1908/" title="The Thirteen Books of Euclid&#39;s Elements, Volume I">
+          <span class="spine-text"><span class="spine-title" lang="en">The Thirteen Books of Euclid&#39;s…</span><span class="spine-by">Euclid</span></span>
+          <span class="spine-foot">1908</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #2f5d3a; --h: 79%; --w: 3.3166666666666664rem;">
+        <a href="https://porism-library.org/galilei-dialogues-concerning-two-1914/" title="Dialogues Concerning Two New Sciences">
+          <span class="spine-text"><span class="spine-title" lang="en">Dialogues Concerning Two New…</span><span class="spine-by">Galilei</span></span>
+          <span class="spine-foot">1914</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #8a5a1c; --h: 77%; --w: 3.15rem;">
+        <a href="https://porism-library.org/macaulay-algebraic-theory-modular-1916/" title="The algebraic theory of modular systems">
+          <span class="spine-text"><span class="spine-title" lang="en">The algebraic theory of modular…</span><span class="spine-by">Macaulay</span></span>
+          <span class="spine-foot">1916</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #8a5a1c; --h: 78%; --w: 4rem;">
+        <a href="https://porism-library.org/nachrichten-von-der-gesellschaft-der-wissenschaften-1918/" title="Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse, 1918 (1 of 33 articles listed)">
+          <span class="ribbon"></span><span class="spine-text"><span class="spine-title" lang="de">Nachrichten von der Gesellschaft…</span></span>
+          <span class="spine-foot">1918</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #8a5a1c; --h: 98%; --w: 4rem;">
+        <a href="https://porism-library.org/mathematische-annalen-1921-v83/" title="Mathematische Annalen, Volume 83 (2 of 22 articles listed)">
+          <span class="ribbon"></span><span class="spine-text"><span class="spine-title" lang="de">Mathematische Annalen</span></span>
+          <span class="spine-foot">1921</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #7b2d26; --h: 74%; --w: 4rem;">
+        <a href="https://porism-library.org/keynes-treatise-probability-1921/" title="A treatise on probability (19 of 42 entries listed)">
+          <span class="ribbon"></span><span class="spine-text"><span class="spine-title" lang="en">A treatise on probability</span><span class="spine-by">Keynes</span></span>
+          <span class="spine-foot">1921</span>
+        </a>
+      </li>
+      
+      <li class="spine" style="--spine: #7b2d26; --h: 87%; --w: 2.9rem;">
+        <a href="https://porism-library.org/descartes-geometry-1925/" title="The Geometry of René Descartes">
+          <span class="spine-text"><span class="spine-title" lang="en">The Geometry of René Descartes</span><span class="spine-by">Descartes</span></span>
+          <span class="spine-foot">1925</span>
+        </a>
+      </li>
+      
+      <li class="bookend" aria-hidden="true"></li>
+    </ul>
+  </div>
+
+  <p class="shelf-key"><span><span class="ribbon-key" aria-hidden="true"></span> A ribbon marks a volume still being added, chapter by chapter. The shelf holds the 13 newest of 48 listed volumes.</span> <span><a href="/stacks/">Visit the Stacks</a>, with every listed volume, or <a href="/browse/">browse all 99</a></span></p>
+  
+</section>
+
+<section aria-labelledby="worker-h">
+  <h2 id="worker-h">Just add AI</h2>
+<figure class="theon">
+  <canvas id="theon-anim" role="img" aria-label="Animation. A row of robots labeled Theon, each with a serial number, sleeps at desks in an old library. A volunteer plugs a cartridge labeled Claude into the first robot's head, then one labeled ChatGPT into the second. Each wakes, picks up a quill and transcribes a dusty book, faster and faster, until the finished pages form tall piles."></canvas>
+  <figcaption>
+    <button type="button" class="button button-small button-quiet" id="theon-toggle" hidden>Play</button>
+    <span>Meet Theon, the Porism worker. Plug in your own Claude or ChatGPT plan and, after a one-time setup, it transcribes old books for the library with no more input from you. <a href="/lend-your-ai/">Lend your AI</a>. <a href="/how-it-works/">See how it works</a>.</span>
+  </figcaption>
+</figure>
+
+</section>
+
+
+<section aria-labelledby="why-h">
+  <h2 id="why-h">From scan to living text</h2>
+  <div class="compare">
+    <figure>
+      <img src="/assets/img/hardy-scan.jpg" width="1000" height="484" loading="lazy" alt="A scanned page of Hardy's Orders of Infinity, 1910: section 9, with formulas set in old type.">
+      <figcaption>The 1910 printing, as scanned by Cornell University Library</figcaption>
+    </figure>
+    <figure>
+      <img src="/assets/img/hardy-edition.jpg" width="1000" height="641" loading="lazy" alt="The same passage in the Porism edition: clean text with typeset formulas.">
+      <figcaption>The same passage in the <a href="https://porism-library.org/hardy-orders-infinity-1910/ch2.html#ch2-art-9">Porism edition</a></figcaption>
+    </figure>
+  </div>
+  <h3 id="figure-h">Figures you can explore</h3>
+  <div class="compare compare-figure">
+    <figure>
+      <img src="/assets/img/dodd-fig-scan.jpg" width="880" height="745" loading="lazy" alt="Dodd's figure as scanned: axes X and Y, a slanting strip S, an annulus A centred at (a, a) touching the strip at T1 and T2, and a circle C about the origin.">
+      <figcaption>A figure from Dodd's 1913 paper in the Annals of Mathematics, as scanned. To a screen reader it is a single picture with one description.</figcaption>
+    </figure>
+    <figure>
+      <div class="ChemAccess-element" data-src="/annals-of-mathematics-1912-v14/generated/prefigure/dodd-1913-figure-1-diagram-diagcess.svg" data-cml="/annals-of-mathematics-1912-v14/generated/prefigure/dodd-1913-figure-1-diagram-annotations.xml"></div>
+      <p class="fig-speech" id="fig-speech" aria-hidden="true">What a screen reader says will appear here.</p>
+      <figcaption>The same figure redrawn in PreFigure, live from the <a href="/annals-of-mathematics-1912-v14/dodd-1913.html#dodd-1913-figure-strip-annulus">Porism edition</a>. Click it and press Enter, then use the arrow keys to step through its axes, strip, circles and points; a screen reader speaks each one. Escape leaves.</figcaption>
+    </figure>
+  </div>
+  <p class="pretext-credit">Every edition is written in <a href="https://pretextbook.org">PreTeXt</a>, the free authoring system built by the PreTeXt community and used for hundreds of open textbooks. Figures are redrawn in <a href="https://prefigure.org">PreFigure</a>, its companion for accessible diagrams that screen readers can explore and that can also be made into tactile graphics. If you write in PreTeXt, we would love your help and your advice.</p>
+</section>
+
+<section aria-labelledby="help-h" class="callout">
+  <h2 id="help-h">Help build the library</h2>
+  <p><a href="https://github.com/porism-library/porism-catalog/issues/new?template=request.yml">Request a book or journal volume</a>, proofread an edition against its scan, or lend spare Claude or ChatGPT usage to the conversion worker. <a href="/contribute/">How to contribute</a>.</p>
+  <p>Do you know one of these books well? Annotate it, translate it, or adopt an old textbook and make a new edition of it. <a href="/build-on/">Build on our books</a>.</p>
+</section>
+
+<script src="/assets/logo.js" defer></script>
+<script src="/assets/theon.js" defer></script>
+<script src="/assets/worker-anim.js" defer></script>
+<script src="/annals-of-mathematics-1912-v14/_static/pretext/js/dist/diagcess/diagcess.js" defer></script>
+<script>
+addEventListener('DOMContentLoaded', () => {
+  if (!window.diagcess) return;
+  diagcess.Base.init();
+  // Show sighted visitors what the screen reader is told.
+  const out = document.getElementById('fig-speech');
+  new MutationObserver(() => {
+    const msg = document.querySelector('.cacc-message[aria-live]');
+    const t = msg && msg.textContent.trim();
+    if (t && t !== out.textContent) out.textContent = t;
+  }).observe(document.body, { subtree: true, childList: true, characterData: true });
+});
+</script>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Porism lists editions hosted elsewhere and hosts no scans. Catalog data is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>: download it as <a href="/catalog.json">JSON</a> or <a href="/catalog.csv">CSV</a>.</p>
+      <p><a href="https://github.com/porism-library/porism-catalog">Source on GitHub</a> · <a href="/queue/">Work queue</a> · <a href="/feed.xml">Feed of new editions</a> · <a href="/about/#takedown">Rights and takedown</a>
+       · <a rel="me" href="https://mathstodon.xyz/@porism">Mathstodon</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    /* Menus open and close by themselves; this closes them on Esc, on a click elsewhere, and when focus moves on. */
+    (() => {
+      const menus = [...document.querySelectorAll(".site-header details")];
+      const close = (keep) => menus.forEach((m) => { if (m !== keep) m.open = false; });
+      menus.forEach((m) => m.addEventListener("toggle", () => { if (m.open) close(m); }));
+      document.addEventListener("click", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("focusin", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("keydown", (e) => {
+        const open = e.key === "Escape" && menus.find((m) => m.open);
+        if (!open) return;
+        if (open.contains(document.activeElement)) open.querySelector("summary").focus();
+        open.open = false;
+      });
+    })();
+  </script>
+  <script>
+    /* Theme toggle: Auto (follow the system), Light, Dark. */
+    (() => {
+      const btn = document.getElementById("theme-toggle");
+      const order = ["auto", "light", "dark"];
+      const label = { auto: "Auto", light: "Light", dark: "Dark" };
+      let current = document.documentElement.dataset.theme || "auto";
+      const show = () => { btn.textContent = `Theme: ${label[current]}`; btn.title = "Switch between automatic, light and dark colors"; };
+      show();
+      btn.addEventListener("click", () => {
+        current = order[(order.indexOf(current) + 1) % order.length];
+        if (current === "auto") delete document.documentElement.dataset.theme;
+        else document.documentElement.dataset.theme = current;
+        try { current === "auto" ? localStorage.removeItem("porism-theme") : localStorage.setItem("porism-theme", current); } catch (e) {}
+        show();
+      });
+    })();
+  </script>
+  
+  <script src="/pagefind/pagefind-ui.js"></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      const ui = new PagefindUI({
+        element: "#search",
+        showSubResults: false,
+        showImages: false,
+        resetStyles: false,
+        showEmptyFilters: false, openFilters: [],
+        translations: { placeholder: "Search titles, authors, subjects" },
+        // Show each record's tidy summary instead of a run of page text.
+        processResult: (result) => {
+          if (result.meta && result.meta.summary) {
+            result.excerpt = result.meta.summary.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+            delete result.meta.summary; // otherwise it also shows as a tag under the result
+          }
+          return result;
+        }
+      });
+      const q = new URLSearchParams(location.search).get("q");
+      if (q) ui.triggerSearch(q);
+    });
+  </script>
+  
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Apply the saved theme before the page paints, so it never flashes. */
+    try { const t = localStorage.getItem("porism-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <title>When something goes wrong · Porism</title>
+  <meta name="description" content="A catalog of reviewed PreTeXt editions of public-domain and openly licensed mathematics, and the queue of books waiting to be converted.">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Newly listed editions" href="/feed.xml">
+  
+  
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-name">Porism</span><span class="brand-tag">Classic mathematics, made accessible</span></a>
+      
+
+<nav aria-label="Site">
+  <ul class="menu">
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Library</summary>
+        <ul>
+          
+          <li><a href="/browse/">Browse</a></li>
+          
+          <li><a href="/search/">Search</a></li>
+          
+          <li><a href="/stacks/">The Stacks</a></li>
+          
+          <li><a href="/wanted/">Wanted</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Contribute</summary>
+        <ul>
+          
+          <li><a href="/contribute/">Ways to contribute</a></li>
+          
+          <li><a href="/lend-your-ai/">Lend your AI</a></li>
+          
+          <li><a href="/build-on/">Build on our books</a></li>
+          
+          <li><a href="/queue/">Work queue</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    <li><a href="/docs/" class="here">Docs</a></li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>About</summary>
+        <ul>
+          
+          <li><a href="/about/">About Porism</a></li>
+          
+          <li><a href="/how-it-works/">How it works</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    <li><button type="button" class="theme-toggle" id="theme-toggle" aria-live="polite">Theme: Auto</button></li>
+  </ul>
+</nav>
+
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    
+<article class="post doc">
+  <p class="crumbs"><a href="/docs/">Docs</a></p>
+  <h1>When something goes wrong</h1>
+  
+  <p>Start with <code>theon doctor</code>. It checks your tools and your logins, and it finds most problems by itself. If it is happy, look
+for the worker's message below.</p>
+<p>Nothing you do here can damage a book. Everything is reviewed before it is added, and a job that fails goes back to the
+queue.</p>
+<h2 id="setting-up">Setting up</h2>
+<ul>
+<li><strong><code>setup FAILED: the skill's Python environment is not there</code></strong>. On Ubuntu and Debian, some packages are missing. Run
+<code>sudo apt install python3-venv python3-dev libcairo2-dev pkg-config</code>, then <code>theon setup</code> again.</li>
+<li><strong>The worker refuses to run on Windows.</strong> It runs only inside Ubuntu (WSL2). Follow the
+<a href="/lend-your-ai/#windows">Windows steps</a>, and type every command in the Ubuntu window.</li>
+<li><strong><code>theon doctor</code> finds a Windows copy of a program.</strong> Ubuntu needs its own copy, even if Windows already has one. Install
+it again from the Ubuntu window.</li>
+<li><strong>The sandbox does not start on Ubuntu 24.04 or later.</strong> (This does not affect WSL2.) Ubuntu's own security settings can
+stop <code>bubblewrap</code>, which keeps your AI's commands inside the job's folder. The worker will not run without it. Ubuntu has
+to be told to allow &quot;unprivileged user namespaces&quot;, which needs administrator rights.</li>
+</ul>
+<h2 id="the-worker-will-not-start-a-job">The worker will not start a job</h2>
+<ul>
+<li><strong><code>no job this worker can take right now</code></strong>. Usually the lines above it, which begin with <code>skipping</code>, say why. With
+<code>--loop</code>, the worker looks again later by itself.</li>
+<li><strong><code>waiting for the book's first entry and its conventions to be merged</code></strong>. A new book's first chapter settles its
+notation, and the other chapters wait for it. Choose another book.</li>
+<li><strong><code>review jobs are for the catalog's reviewers</code></strong>. This is normal. Reviewing is by invitation.</li>
+<li><strong><code>Tesseract has no … language data</code></strong>. The book is in a language that your computer cannot read yet. On a Mac, run
+<code>brew install tesseract-lang</code>. On Ubuntu, run <code>sudo apt install tesseract-ocr-all</code>.</li>
+<li><strong><code>validate PreTeXt offline with jing, which is not installed</code></strong>. On a Mac, run <code>brew install jing-trang</code>. On Ubuntu,
+run <code>sudo apt install jing</code>.</li>
+<li><strong><code>not starting: … need Claude Opus 5.5 or later …</code></strong>. Your AI would run a model that is too light for mathematics. Add
+<code>--model opus</code>, or with Codex <code>--model gpt-6.1-sol</code>. (<a href="/docs/costs-plans-models/#which-models-can-do-the-work">Why?</a>)</li>
+<li><strong><code>pausing … minutes</code></strong>. Your plan has reached the limit you set. The worker continues when there is room. To allow more,
+see <a href="/docs/costs-plans-models/#how-much-of-your-plan-it-uses">How much of your plan it uses</a>.</li>
+<li><strong><code>usage cannot be read (counts as full)</code></strong>. The worker cannot see how much of your plan is used, so it waits. Run <code>claude</code>
+(or <code>codex</code>) once and check that you are logged in with your plan. If you have only an API key, add <code>--api</code> and a
+<a href="/docs/costs-plans-models/#paying-with-an-api-key">budget</a>.</li>
+<li><strong><code>--api needs a key</code></strong>, or the API turned the key down. Copy the key again from the
+<a href="https://platform.claude.com/settings/keys">Claude Console</a>, and check that its organization has credit.</li>
+<li><strong><code>it may cost $…, more than the budget … allows</code></strong>. The job is too big for your budget, so the worker leaves it to others. Raise
+the budget if you want it.</li>
+<li><strong><code>the catalog turned down the claim</code></strong>. You hold as many jobs as one account may
+(3). With <code>--loop</code>, the worker tries again in an hour.</li>
+<li><strong><code>not ours</code></strong>. Someone else claimed the job first, or our bot did not answer in time. Choose another job, or try again in
+a few minutes.</li>
+</ul>
+<h2 id="a-job-stopped-halfway">A job stopped halfway</h2>
+<ul>
+<li><strong><code>job failed: …</code></strong> and then <strong><code>released</code></strong>. The job went back to the queue, and your work so far is still on your
+computer. The worker carries on with other jobs. If the message is about your network or login, fix that and try the same
+job again with <code>--job</code> and its number. If not, please tell us.</li>
+<li><strong><code>jobs in a row failed with an error; stopping</code></strong>. The cause is probably on your computer, such as a login
+that has expired. Run <code>theon doctor</code>.</li>
+<li><strong><code>GitHub did not answer</code></strong>. The worker tries again by itself.</li>
+<li><strong>You closed the laptop, or the computer restarted.</strong> Start the worker again. It goes back to the job you hold first.</li>
+<li><strong>You want to give a job back.</strong> Run <code>theon release</code> and the job's number.</li>
+</ul>
+<h2 id="trouble-with-a-scan">Trouble with a scan</h2>
+<ul>
+<li><strong>The scan does not match the catalog's record.</strong> The library may have changed the file. Please tell us, and choose
+another book.</li>
+<li><strong>The book's scan is at HathiTrust.</strong> The worker cannot download those by itself, so it skips them. If you can download the
+whole book yourself, you can <a href="/docs/hathitrust-scans/">give it to the worker</a>.</li>
+</ul>
+<h2 id="the-worker-takes-up-a-lot-of-disk-space">The worker takes up a lot of disk space</h2>
+<p>The worker keeps a full log of every AI run in <code>~/.local/state/theon/logs</code>. A log is about 13 MB on average, and one job can
+have several. After weeks of steady work, that can reach tens of gigabytes! Run this now and then:</p>
+<pre><code>theon clean
+</code></pre>
+<p>It shows how much space is taken by logs and job folders that have not been used for a week, and deletes them if you say yes. It
+is safe while a worker runs. Add <code>--scans</code> to delete downloaded scans too. (Scans that you added yourself are always kept.) If
+a job failed and you plan to ask us about it, wait until we have answered. An unfinished job in those folders would start over.</p>
+<p><code>theon clean</code> came with version <code>v2026.12.29.1947</code>. If yours is older, <a href="#updating">update</a> first.</p>
+<h2 id="updating">Updating</h2>
+<p>When a new version is out, the worker says so and prints the command that installs it. Run that command, then
+<code>theon setup</code>. (<code>uv tool upgrade</code> does nothing here, because each version is installed by its own name.) The current version
+is <code>v2027.1.1.1541</code>.</p>
+<h2 id="ask-for-help">Ask for help</h2>
+<p>Send us three things:</p>
+<ol>
+<li>what <code>theon --version</code> prints,</li>
+<li>what <code>theon doctor</code> prints, and</li>
+<li>the worker's last twenty lines or so.</li>
+</ol>
+<p>For a job that failed, the worker also prints the name of a <code>traceback</code> file in <code>~/.local/state/theon/logs</code>. Please add it.
+The board is public, so take out anything that you would rather not share. (File paths often contain your name.)</p>
+<p>Post them in <a href="https://github.com/orgs/porism-library/discussions/categories/q-a">Q&amp;A</a> on our discussion board. No question is too small.</p>
+<p>If the problem is a mistake in a <em>book</em>, use the <strong>Report a problem</strong> link on that page of the book.</p>
+
+</article>
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Porism lists editions hosted elsewhere and hosts no scans. Catalog data is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>: download it as <a href="/catalog.json">JSON</a> or <a href="/catalog.csv">CSV</a>.</p>
+      <p><a href="https://github.com/porism-library/porism-catalog">Source on GitHub</a> · <a href="/queue/">Work queue</a> · <a href="/feed.xml">Feed of new editions</a> · <a href="/about/#takedown">Rights and takedown</a>
+       · <a rel="me" href="https://mathstodon.xyz/@porism">Mathstodon</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    /* Menus open and close by themselves; this closes them on Esc, on a click elsewhere, and when focus moves on. */
+    (() => {
+      const menus = [...document.querySelectorAll(".site-header details")];
+      const close = (keep) => menus.forEach((m) => { if (m !== keep) m.open = false; });
+      menus.forEach((m) => m.addEventListener("toggle", () => { if (m.open) close(m); }));
+      document.addEventListener("click", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("focusin", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("keydown", (e) => {
+        const open = e.key === "Escape" && menus.find((m) => m.open);
+        if (!open) return;
+        if (open.contains(document.activeElement)) open.querySelector("summary").focus();
+        open.open = false;
+      });
+    })();
+  </script>
+  <script>
+    /* Theme toggle: Auto (follow the system), Light, Dark. */
+    (() => {
+      const btn = document.getElementById("theme-toggle");
+      const order = ["auto", "light", "dark"];
+      const label = { auto: "Auto", light: "Light", dark: "Dark" };
+      let current = document.documentElement.dataset.theme || "auto";
+      const show = () => { btn.textContent = `Theme: ${label[current]}`; btn.title = "Switch between automatic, light and dark colors"; };
+      show();
+      btn.addEventListener("click", () => {
+        current = order[(order.indexOf(current) + 1) % order.length];
+        if (current === "auto") delete document.documentElement.dataset.theme;
+        else document.documentElement.dataset.theme = current;
+        try { current === "auto" ? localStorage.removeItem("porism-theme") : localStorage.setItem("porism-theme", current); } catch (e) {}
+        show();
+      });
+    })();
+  </script>
+  
+</body>
+</html>

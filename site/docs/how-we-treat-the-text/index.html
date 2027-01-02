@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Apply the saved theme before the page paints, so it never flashes. */
+    try { const t = localStorage.getItem("porism-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <title>How we treat the text · Porism</title>
+  <meta name="description" content="A catalog of reviewed PreTeXt editions of public-domain and openly licensed mathematics, and the queue of books waiting to be converted.">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Newly listed editions" href="/feed.xml">
+  
+  
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-name">Porism</span><span class="brand-tag">Classic mathematics, made accessible</span></a>
+      
+
+<nav aria-label="Site">
+  <ul class="menu">
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Library</summary>
+        <ul>
+          
+          <li><a href="/browse/">Browse</a></li>
+          
+          <li><a href="/search/">Search</a></li>
+          
+          <li><a href="/stacks/">The Stacks</a></li>
+          
+          <li><a href="/wanted/">Wanted</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Contribute</summary>
+        <ul>
+          
+          <li><a href="/contribute/">Ways to contribute</a></li>
+          
+          <li><a href="/lend-your-ai/">Lend your AI</a></li>
+          
+          <li><a href="/build-on/">Build on our books</a></li>
+          
+          <li><a href="/queue/">Work queue</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    <li><a href="/docs/" class="here">Docs</a></li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>About</summary>
+        <ul>
+          
+          <li><a href="/about/">About Porism</a></li>
+          
+          <li><a href="/how-it-works/">How it works</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    <li><button type="button" class="theme-toggle" id="theme-toggle" aria-live="polite">Theme: Auto</button></li>
+  </ul>
+</nav>
+
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    
+<article class="post doc">
+  <p class="crumbs"><a href="/docs/">Docs</a></p>
+  <h1>How we treat the text</h1>
+  
+  <p>A Porism edition is a <em>remaster</em>. When a studio remasters an old film, it cleans up the picture and the sound for a modern audience. It does not recut scenes or add new effects. We treat books the same way: we repair the printing, leaving the author's work alone as much as possible.</p>
+<p>So we fix clear typos, restore damaged text, and set everything in a form that can be searched, resized, and read aloud. The words, the arguments and the mathematics stay the author's, including the parts that turned out to be wrong. Whenever we correct the wording or a formula, a note tells you what was printed.</p>
+<h2 id="where-did-it-go-wrong">Where did it go wrong?</h2>
+<p>What we do about something that looks wrong depends on where it went wrong.</p>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Example</th>
+<th>What we do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>In the printing</td>
+<td>Veblen and Young's <em>Projective Geometry</em> prints &quot;mutiplication&quot; for &quot;multiplication&quot;</td>
+<td>Correct it, and give the printed version in a note</td>
+</tr>
+<tr>
+<td>In the author's mathematics</td>
+<td>A theorem is false as stated</td>
+<td>Keep it, and say what is wrong in a note</td>
+</tr>
+<tr>
+<td>In this copy, or its scan</td>
+<td>A folded corner hides the ends of four lines</td>
+<td>Recover what was printed, from another copy if need be</td>
+</tr>
+<tr>
+<td>In our transcription</td>
+<td>We wrote &lt; where the page has ≺</td>
+<td>Fix it</td>
+</tr>
+</tbody>
+</table>
+<p>So the first step is always to look closely at the page image. Some apparent typos turn out to be ours: we recorded &quot;tben&quot; as a misprint in Hardy's <em>Orders of Infinity</em>, but the full-size photograph plainly says &quot;then&quot;.</p>
+<h2 id="typos">Typos</h2>
+<p>We correct a clear typo in the text and say so in a short note: &quot;The original prints <em>mutiplication</em>, an apparent typo.&quot; Everyone then reads &quot;multiplication&quot;, including someone listening with a screen reader, and the printed version is still on record.</p>
+<p>We also correct small slips in formulas: a wrong sign, letter, subscript or bracket. The test is whether the publisher would have listed it on an errata page and fixed it in a second printing.</p>
+<p>For example, equation (325) in Gibbs's <em>Statistical Mechanics</em> is printed as <span class="math">\((\psi + \bar\varepsilon)/\Theta = \bar\eta\)</span>. The plus sign has to be a minus sign. Gibbs uses (325) to get from (324) to (326), which works only with a minus, and (331) needs the same minus. So we print <span class="math">\((\psi - \bar\varepsilon)/\Theta = \bar\eta\)</span>, with this note: &quot;The original prints <span class="math">\(\psi + \bar\varepsilon\)</span>, an apparent misprint for <span class="math">\(\psi - \bar\varepsilon\)</span>. Equations (326) and (331) require the minus sign.&quot;</p>
+<p>A wrong correction to a formula does more harm than a typo left alone, so we want to be as sure as we are about &quot;mutiplication&quot;. We correct a formula only when all five of these hold:</p>
+<ol>
+<li><strong>The page is clear.</strong> We check the full-size photograph, and another copy if anything is marked or worn. (In our copy of Gibbs, a reader's pencil covers the top of that plus sign. Two unmarked copies plainly show a plus.)</li>
+<li><strong>Only one correction works.</strong> If two different changes would repair the formula, we make neither.</li>
+<li><strong>The mathematics around it forces the change.</strong> The note says how, so that a reader can check.</li>
+<li><strong>Nothing else has to change.</strong> If later steps rely on what is printed, the mistake is the author's, and the next section applies.</li>
+<li><strong>A second reviewer agrees,</strong> after working it out independently, without being told the proposed correction. For now the second reviewer is usually another AI.</li>
+</ol>
+<p>If we suspect a typo, in words or in a formula, but are not certain, we keep what is printed and say what looks wrong in a note.</p>
+<p>An old spelling is not a typo. &quot;Coördinates&quot; keeps its diaeresis.</p>
+<h2 id="mathematical-errors">Mathematical errors</h2>
+<p>Sometimes the page says what the author meant, and it is false. Fixing that would be recutting the film. We keep the text and add a note that says what is wrong and, if possible, gives a correction or a reference.</p>
+<ul>
+<li><strong>The bar is high.</strong> A note needs a specific false statement or a gap that breaks the proof, along with a reason a reader can check. A human mathematician confirms it before it appears.</li>
+<li><strong>Old standards are not errors.</strong> An argument that was acceptable in 1850 and would need more care today gets no note.</li>
+<li><strong>We do not referee.</strong> We note the errors we come across. The absence of a note does not mean that we checked the proof.</li>
+</ul>
+<h2 id="the-author-s-own-corrections">The author's own corrections</h2>
+<p>Many books end with a list of errata. Those are changes the author asked for, so we make them in the text, each with a note, and we also transcribe the list itself. We check each one first, because errata lists contain mistakes too. In the first section of the <em>Disquisitiones</em>, for example, the page prints <span class="math">\((A - a)/m\)</span>, and Gauss's errata change it to <span class="math">\((a - A)/m\)</span>. We print <span class="math">\((a - A)/m\)</span>, and the note gives the original version.</p>
+<p>Longer additions, such as a new argument or a reference, stay in the author's list, with a link from the place they concern.</p>
+<h2 id="damaged-missing-and-doubtful-text">Damaged, missing and doubtful text</h2>
+<p>A flaw in one copy is not part of the book. We want what the printer printed, so we work down this list and stop at the first step that settles it.</p>
+<ol>
+<li><strong>Worn but clear.</strong> If a letter is broken or blotted and the word is still certain, we write the word. A comment in the source records what the page shows.</li>
+<li><strong>Unclear in our scan.</strong> We look at the full-size photograph, and then at another copy of the same printing. A comment in the source says which copy settled it. (A later edition may differ, so it can suggest a reading but never settle one.)</li>
+<li><strong>Lost, but forced by the sense.</strong> If no copy shows it and only one reading is possible, we supply it, and a note says that we did.</li>
+<li><strong>Two possible readings.</strong> If the choice could change the meaning, we print the likelier one with a <strong>[?]</strong> note that says what is in doubt.</li>
+<li><strong>Lost.</strong> We leave a visible gap and say roughly how much is missing. We never guess, and we never close up the gap as if nothing were there.</li>
+</ol>
+<p>(This is our aim, and we are not all the way there. Our editions cannot show a gap yet, words that we supplied are recorded only
+in the source, and the worker looks at only one copy by itself.)</p>
+<p>Library stamps, bookplates and readers' pencil marks belong to the copy, so we leave them out.</p>
+<h2 id="old-words-old-notation-old-ideas">Old words, old notation, old ideas</h2>
+<p>We keep the author's spelling, grammar and notation, even where they are inconsistent or long out of fashion. <em>Principia Mathematica</em> keeps its dots.</p>
+<p>We also keep passages whose views we find wrong or offensive. Reproducing a book is not an endorsement of it.</p>
+<h2 id="the-look-of-the-page">The look of the page</h2>
+<p>We reproduce the text and the mathematics. We do not reproduce the look of the page, because the point of a new edition is that it can be searched, resized and read aloud.</p>
+<ul>
+<li><strong>Dropped:</strong> line and page breaks, end-of-line hyphens, running heads and printed page numbers. The source records where each printed page begins.</li>
+<li><strong>Restyled:</strong> typefaces, spacing, small type, quotation marks, and long s (ſ), which becomes s.</li>
+<li><strong>Labeled:</strong> a statement that is plainly a theorem is marked as one, so it may gain a heading that the original lacks.</li>
+<li><strong>Renumbered:</strong> journal articles keep their printed numbers, because later papers cite an article's theorems and equations by number, and a reader who looks up &quot;Theorem 4&quot; should find Theorem 4. Books usually take PreTeXt's numbering by chapter, and cross-references are updated to match.</li>
+<li><strong>Linked:</strong> references inside the book become links.</li>
+</ul>
+<p>Where one of these choices would affect the mathematics, the mathematics wins. Each book also has a public conventions file that records choices particular to it, such as which symbol stands for each unusual glyph.</p>
+<h2 id="figures">Figures</h2>
+<p>A redrawn figure shows what the original shows, no more and no less, with the same labels in the same places. Mistakes follow the same rules as in the text: we correct a clear slip, such as a wrong label, with a note, and we keep anything that is part of the mathematics. The descriptions written for screen readers are ours.</p>
+<h2 id="our-notes">Our notes</h2>
+<p>Every note from Porism looks different from the author's footnotes, says that it is ours, and does not disturb the original numbering. A note labeled <strong>[corrected]</strong> gives the printed version, what it was changed to, and the reason where one is needed. A note labeled <strong>[?]</strong> marks a reading that we are not sure of. Notes are for corrections and problems: typos we fixed, mathematical errors, and doubtful or missing words. Historical commentary, modern notation and links to later work would be welcome someday, as a separate layer.</p>
+<h2 id="if-you-are-not-sure">If you are not sure</h2>
+<ul>
+<li><strong>Volunteers and their AI assistants:</strong> keep what the page shows, record the doubt, and let someone else look. Never correct anything silently, however obvious it seems.</li>
+<li><strong>Readers:</strong> use the <strong>Report a problem</strong> link on any page. We check each report against the scan. If the mistake is ours, we fix it. If it is a typo in the original, we correct it with a note. If it is the author's own error, we add a note.</li>
+</ul>
+<p>Every change to a published edition is public, in the history of the book's repository.</p>
+
+</article>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Porism lists editions hosted elsewhere and hosts no scans. Catalog data is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>: download it as <a href="/catalog.json">JSON</a> or <a href="/catalog.csv">CSV</a>.</p>
+      <p><a href="https://github.com/porism-library/porism-catalog">Source on GitHub</a> · <a href="/queue/">Work queue</a> · <a href="/feed.xml">Feed of new editions</a> · <a href="/about/#takedown">Rights and takedown</a>
+       · <a rel="me" href="https://mathstodon.xyz/@porism">Mathstodon</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    /* Menus open and close by themselves; this closes them on Esc, on a click elsewhere, and when focus moves on. */
+    (() => {
+      const menus = [...document.querySelectorAll(".site-header details")];
+      const close = (keep) => menus.forEach((m) => { if (m !== keep) m.open = false; });
+      menus.forEach((m) => m.addEventListener("toggle", () => { if (m.open) close(m); }));
+      document.addEventListener("click", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("focusin", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("keydown", (e) => {
+        const open = e.key === "Escape" && menus.find((m) => m.open);
+        if (!open) return;
+        if (open.contains(document.activeElement)) open.querySelector("summary").focus();
+        open.open = false;
+      });
+    })();
+  </script>
+  <script>
+    /* Theme toggle: Auto (follow the system), Light, Dark. */
+    (() => {
+      const btn = document.getElementById("theme-toggle");
+      const order = ["auto", "light", "dark"];
+      const label = { auto: "Auto", light: "Light", dark: "Dark" };
+      let current = document.documentElement.dataset.theme || "auto";
+      const show = () => { btn.textContent = `Theme: ${label[current]}`; btn.title = "Switch between automatic, light and dark colors"; };
+      show();
+      btn.addEventListener("click", () => {
+        current = order[(order.indexOf(current) + 1) % order.length];
+        if (current === "auto") delete document.documentElement.dataset.theme;
+        else document.documentElement.dataset.theme = current;
+        try { current === "auto" ? localStorage.removeItem("porism-theme") : localStorage.setItem("porism-theme", current); } catch (e) {}
+        show();
+      });
+    })();
+  </script>
+  
+</body>
+</html>

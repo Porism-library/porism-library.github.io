@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Apply the saved theme before the page paints, so it never flashes. */
+    try { const t = localStorage.getItem("porism-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <title>Books scanned at HathiTrust · Porism</title>
+  <meta name="description" content="A catalog of reviewed PreTeXt editions of public-domain and openly licensed mathematics, and the queue of books waiting to be converted.">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Newly listed editions" href="/feed.xml">
+  
+  
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-name">Porism</span><span class="brand-tag">Classic mathematics, made accessible</span></a>
+      
+
+<nav aria-label="Site">
+  <ul class="menu">
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Library</summary>
+        <ul>
+          
+          <li><a href="/browse/">Browse</a></li>
+          
+          <li><a href="/search/">Search</a></li>
+          
+          <li><a href="/stacks/">The Stacks</a></li>
+          
+          <li><a href="/wanted/">Wanted</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Contribute</summary>
+        <ul>
+          
+          <li><a href="/contribute/">Ways to contribute</a></li>
+          
+          <li><a href="/lend-your-ai/">Lend your AI</a></li>
+          
+          <li><a href="/build-on/">Build on our books</a></li>
+          
+          <li><a href="/queue/">Work queue</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    <li><a href="/docs/" class="here">Docs</a></li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>About</summary>
+        <ul>
+          
+          <li><a href="/about/">About Porism</a></li>
+          
+          <li><a href="/how-it-works/">How it works</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    <li><button type="button" class="theme-toggle" id="theme-toggle" aria-live="polite">Theme: Auto</button></li>
+  </ul>
+</nav>
+
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    
+<article class="post doc">
+  <p class="crumbs"><a href="/docs/">Docs</a></p>
+  <h1>Books scanned at HathiTrust</h1>
+  
+  <p>Most of our scans come from the Internet Archive, and the worker downloads those by itself. Some books are only at
+<a href="https://www.hathitrust.org/">HathiTrust</a>. Anyone can read them there page by page, but downloading a whole book can need a
+login from a member library, such as a university's. If you have one, you can open up books that nobody else can work on!</p>
+<h2 id="give-the-worker-the-file">Give the worker the file</h2>
+<ol>
+<li>In the <a href="/queue/">work queue</a>, find a book marked <strong>manual download</strong>, and follow the link to its scan. (There are only a
+few of these, and on some days there are none.)</li>
+<li>Download the whole book as a PDF. Do not change the file.</li>
+<li>Tell the worker about it:</li>
+</ol>
+<pre><code>theon add-scan hathitrust:uc1.b4319248 FILE.pdf --certify &quot;who supplies it and why it is free to use&quot;
+</code></pre>
+<p>Put your file's name in place of <code>FILE.pdf</code>, and the book's own HathiTrust number in place of <code>uc1.b4319248</code>. (It is the part
+of the scan's web address after <code>id=</code>.) Between the quotation marks, say who you are and why the book is free to use, for
+example &quot;Downloaded by J. Smith through the university library; published in the US in 1912&quot;.</p>
+<p>From then on the worker takes that book's jobs like any others.</p>
+<h2 id="what-to-know">What to know</h2>
+<ul>
+<li><strong>Keep the file's copy in the worker.</strong> Later jobs for the same book, such as reviews and figures, need it too. Unless
+someone else adds their own download, your worker is the only one that can do them.</li>
+<li><strong>Do not upload the scan anywhere,</strong> to the Internet Archive or to GitHub. When Google made the page images, HathiTrust
+asks that they not be shared again. The text we transcribe from them is not covered by this. The worker follows the
+same rule by itself, and publishes no pictures cut from those pages.</li>
+<li><strong>If a page is missing,</strong> scan it from another copy and put it in its place in the PDF. Leave HathiTrust's own pages as
+they are, so that the worker can tell which one you added.</li>
+</ul>
+
+</article>
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Porism lists editions hosted elsewhere and hosts no scans. Catalog data is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>: download it as <a href="/catalog.json">JSON</a> or <a href="/catalog.csv">CSV</a>.</p>
+      <p><a href="https://github.com/porism-library/porism-catalog">Source on GitHub</a> · <a href="/queue/">Work queue</a> · <a href="/feed.xml">Feed of new editions</a> · <a href="/about/#takedown">Rights and takedown</a>
+       · <a rel="me" href="https://mathstodon.xyz/@porism">Mathstodon</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    /* Menus open and close by themselves; this closes them on Esc, on a click elsewhere, and when focus moves on. */
+    (() => {
+      const menus = [...document.querySelectorAll(".site-header details")];
+      const close = (keep) => menus.forEach((m) => { if (m !== keep) m.open = false; });
+      menus.forEach((m) => m.addEventListener("toggle", () => { if (m.open) close(m); }));
+      document.addEventListener("click", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("focusin", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("keydown", (e) => {
+        const open = e.key === "Escape" && menus.find((m) => m.open);
+        if (!open) return;
+        if (open.contains(document.activeElement)) open.querySelector("summary").focus();
+        open.open = false;
+      });
+    })();
+  </script>
+  <script>
+    /* Theme toggle: Auto (follow the system), Light, Dark. */
+    (() => {
+      const btn = document.getElementById("theme-toggle");
+      const order = ["auto", "light", "dark"];
+      const label = { auto: "Auto", light: "Light", dark: "Dark" };
+      let current = document.documentElement.dataset.theme || "auto";
+      const show = () => { btn.textContent = `Theme: ${label[current]}`; btn.title = "Switch between automatic, light and dark colors"; };
+      show();
+      btn.addEventListener("click", () => {
+        current = order[(order.indexOf(current) + 1) % order.length];
+        if (current === "auto") delete document.documentElement.dataset.theme;
+        else document.documentElement.dataset.theme = current;
+        try { current === "auto" ? localStorage.removeItem("porism-theme") : localStorage.setItem("porism-theme", current); } catch (e) {}
+        show();
+      });
+    })();
+  </script>
+  
+</body>
+</html>

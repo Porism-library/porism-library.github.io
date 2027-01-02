@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Apply the saved theme before the page paints, so it never flashes. */
+    try { const t = localStorage.getItem("porism-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <title>Your first job · Porism</title>
+  <meta name="description" content="A catalog of reviewed PreTeXt editions of public-domain and openly licensed mathematics, and the queue of books waiting to be converted.">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Newly listed editions" href="/feed.xml">
+  
+  
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-name">Porism</span><span class="brand-tag">Classic mathematics, made accessible</span></a>
+      
+
+<nav aria-label="Site">
+  <ul class="menu">
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Library</summary>
+        <ul>
+          
+          <li><a href="/browse/">Browse</a></li>
+          
+          <li><a href="/search/">Search</a></li>
+          
+          <li><a href="/stacks/">The Stacks</a></li>
+          
+          <li><a href="/wanted/">Wanted</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Contribute</summary>
+        <ul>
+          
+          <li><a href="/contribute/">Ways to contribute</a></li>
+          
+          <li><a href="/lend-your-ai/">Lend your AI</a></li>
+          
+          <li><a href="/build-on/">Build on our books</a></li>
+          
+          <li><a href="/queue/">Work queue</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    <li><a href="/docs/" class="here">Docs</a></li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>About</summary>
+        <ul>
+          
+          <li><a href="/about/">About Porism</a></li>
+          
+          <li><a href="/how-it-works/">How it works</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    <li><button type="button" class="theme-toggle" id="theme-toggle" aria-live="polite">Theme: Auto</button></li>
+  </ul>
+</nav>
+
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    
+<article class="post doc">
+  <p class="crumbs"><a href="/docs/">Docs</a></p>
+  <h1>Your first job</h1>
+  
+  <p>You lend Porism your AI by running a small program, <code>theon</code>, on your computer. It takes a chapter from the
+<a href="/queue/">work queue</a>, has your AI transcribe it, checks the result, and hands it in. You do not need to know PreTeXt, and
+you do not need to check the mathematics yourself. This page takes you through one short chapter, start to finish.</p>
+<h2 id="before-you-start">Before you start</h2>
+<p>You need to be able to open a terminal and paste a command into it. You also need a GitHub account, and a Claude plan that
+includes Claude Code or a ChatGPT plan that includes Codex. (See <a href="/docs/costs-plans-models/">Costs, plans and models</a>, also
+if you would rather pay with an API key.)</p>
+<p>Then follow the <a href="/lend-your-ai/">setup steps</a> to install the tools for your system, and run these two lines:</p>
+<pre><code>theon doctor
+theon setup
+</code></pre>
+<p><code>theon doctor</code> lists what is ready and what is missing. If it says <code>MISSING</code>, fix that first. <code>theon setup</code> downloads
+PreTeXt and the instructions that your AI follows. Its report may mention that <code>xelatex</code> is missing. You can ignore that,
+because the PDFs are built elsewhere.</p>
+<h2 id="pick-a-short-chapter">Pick a short chapter</h2>
+<p>Left to itself, the worker takes whatever is at the top of the queue, and that can be a long chapter in German. For a
+first job, we suggest choosing one yourself. Open the <a href="/queue/">work queue</a> and look for a row that</p>
+<ul>
+<li>begins with <strong>Convert</strong> and says <strong>Open</strong>,</li>
+<li>covers about ten pages or fewer (the page range is in the row),</li>
+<li>is in a language that you read, so that you can enjoy the result, and</li>
+<li>belongs to a book that already has at least one chapter listed. (A new book's first chapter also settles its notation,
+which makes it a harder job, and its other chapters wait for it.)</li>
+</ul>
+<p>We suggest saving <em>Principia Mathematica</em> for later, because its notation is unlike anything else in the queue.</p>
+<p>Note the number in the row's last column, such as <code>#2611</code>. The commands below use <code>2611</code>; put your own number in its place.</p>
+<h2 id="do-a-trial-run">Do a trial run</h2>
+<pre><code>theon work --once --dry-run --job 2611
+</code></pre>
+<p>A dry run does the whole job on your computer but tells nobody: it claims nothing and hands nothing in. It does use your
+plan as a real job would. It is not wasted, though. When you run the same job for real, the worker reuses the
+transcription if it passes the checks.</p>
+<p>The worker prints a line for each step. First it downloads the scan. Next your AI reads the pages and writes the chapter,
+which is the long part, and prints nothing for some minutes. Then the worker checks the result, and sends it back to your AI
+once if something is wrong. At the end it prints where it put the working copy. You are welcome to look!</p>
+<h2 id="hand-it-in">Hand it in</h2>
+<pre><code>theon work --once --job 2611
+</code></pre>
+<p>This time the worker claims the job on GitHub, so that nobody else starts on it. When the chapter passes the checks, the
+worker makes your own copy (a &quot;fork&quot;) of the book's repository, puts the chapter there, and opens a pull request, which is
+a request to add your work to the book. Everything appears under your GitHub account. You will see lines like these:</p>
+<pre><code>claimed #2611
+...
+submitted on #2611
+</code></pre>
+<p>That is the end of your part. Thank you!</p>
+<h2 id="what-happens-next">What happens next</h2>
+<ol>
+<li><strong>Review.</strong> A fresh AI, run by one of our reviewers, compares every page of your chapter with the scan. It fixes what
+it finds, or marks it as doubtful. <strong>You do not have to answer anything.</strong></li>
+<li><strong>Merge.</strong> When the review is in and the checks pass, our bot adds the chapter to the book.</li>
+<li><strong>Listing.</strong> The chapter appears in the <a href="/browse/">catalog</a> with an <strong>AI-checked</strong> badge. If it is the book's first
+chapter, a maintainer signs off on the rights before the book is listed.</li>
+</ol>
+<p>The worker's last line says that &quot;any worker&quot; can take the review. For now that means any <em>reviewer's</em> worker.</p>
+<p>How soon this happens depends on when a reviewer's computer is running, so please be patient with us. You can follow it all on
+your pull request.</p>
+<h2 id="keep-going">Keep going</h2>
+<pre><code>theon work --loop
+</code></pre>
+<p>This takes one job after another. It starts a job only while less than half of your plan's limits is used, unless you say
+otherwise, and it waits when there is no room left. (The <a href="/docs/costs-plans-models/#how-much-of-your-plan-it-uses">costs page</a> explains how to change
+that.)</p>
+<ul>
+<li><strong>To choose a book,</strong> add <code>--book</code> and the book's name in its web address, such as
+<code>--book galilei-dialogues-concerning-two-1914</code>.</li>
+<li><strong>To stop,</strong> press Ctrl-C once, or run <code>theon stop</code> in another window. The worker finishes the step it is on. Press
+Ctrl-C twice to stop at once, and the worker gives the job back.</li>
+<li><strong>To take a break,</strong> just stop. A job you hold is yours for 48 hours, and the worker renews it while it runs. If you never
+come back, the job reopens for someone else. You can hold 3 jobs at a time.</li>
+</ul>
+<p>The worker's logs can grow to many gigabytes over weeks of work, so run <code>theon clean</code> now and then. (<a href="/docs/when-something-goes-wrong/#the-worker-takes-up-a-lot-of-disk-space">What it
+deletes</a>)</p>
+<p>If the worker says something you do not understand, see <a href="/docs/when-something-goes-wrong/">When something goes wrong</a>.</p>
+<h2 id="commands-at-a-glance">Commands at a glance</h2>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>theon doctor</code></td>
+<td>Checks your tools and logins</td>
+</tr>
+<tr>
+<td><code>theon setup</code></td>
+<td>Downloads PreTeXt and the instructions for your AI; run it again after an update</td>
+</tr>
+<tr>
+<td><code>theon jobs</code></td>
+<td>Lists the open jobs and who holds which</td>
+</tr>
+<tr>
+<td><code>theon work --once</code></td>
+<td>Does one job and stops</td>
+</tr>
+<tr>
+<td><code>theon work --loop</code></td>
+<td>Does one job after another</td>
+</tr>
+<tr>
+<td><code>theon usage</code></td>
+<td>Shows how much of your plan is used, and whether a job would start</td>
+</tr>
+<tr>
+<td><code>theon stop</code></td>
+<td>Stops a running worker after its current step</td>
+</tr>
+<tr>
+<td><code>theon release 2611</code></td>
+<td>Gives a job back</td>
+</tr>
+<tr>
+<td><code>theon clean</code></td>
+<td>Deletes old logs and job folders, after asking</td>
+</tr>
+<tr>
+<td><code>theon --version</code></td>
+<td>Says which version you have</td>
+</tr>
+</tbody>
+</table>
+
+</article>
+
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Porism lists editions hosted elsewhere and hosts no scans. Catalog data is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>: download it as <a href="/catalog.json">JSON</a> or <a href="/catalog.csv">CSV</a>.</p>
+      <p><a href="https://github.com/porism-library/porism-catalog">Source on GitHub</a> · <a href="/queue/">Work queue</a> · <a href="/feed.xml">Feed of new editions</a> · <a href="/about/#takedown">Rights and takedown</a>
+       · <a rel="me" href="https://mathstodon.xyz/@porism">Mathstodon</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    /* Menus open and close by themselves; this closes them on Esc, on a click elsewhere, and when focus moves on. */
+    (() => {
+      const menus = [...document.querySelectorAll(".site-header details")];
+      const close = (keep) => menus.forEach((m) => { if (m !== keep) m.open = false; });
+      menus.forEach((m) => m.addEventListener("toggle", () => { if (m.open) close(m); }));
+      document.addEventListener("click", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("focusin", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("keydown", (e) => {
+        const open = e.key === "Escape" && menus.find((m) => m.open);
+        if (!open) return;
+        if (open.contains(document.activeElement)) open.querySelector("summary").focus();
+        open.open = false;
+      });
+    })();
+  </script>
+  <script>
+    /* Theme toggle: Auto (follow the system), Light, Dark. */
+    (() => {
+      const btn = document.getElementById("theme-toggle");
+      const order = ["auto", "light", "dark"];
+      const label = { auto: "Auto", light: "Light", dark: "Dark" };
+      let current = document.documentElement.dataset.theme || "auto";
+      const show = () => { btn.textContent = `Theme: ${label[current]}`; btn.title = "Switch between automatic, light and dark colors"; };
+      show();
+      btn.addEventListener("click", () => {
+        current = order[(order.indexOf(current) + 1) % order.length];
+        if (current === "auto") delete document.documentElement.dataset.theme;
+        else document.documentElement.dataset.theme = current;
+        try { current === "auto" ? localStorage.removeItem("porism-theme") : localStorage.setItem("porism-theme", current); } catch (e) {}
+        show();
+      });
+    })();
+  </script>
+  
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Apply the saved theme before the page paints, so it never flashes. */
+    try { const t = localStorage.getItem("porism-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <title>How it works · Porism</title>
+  <meta name="description" content="How an old scan becomes a Porism edition, step by step, with Theon the robot.">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="alternate" type="application/atom+xml" title="Newly listed editions" href="/feed.xml">
+  
+  
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="brand-name">Porism</span><span class="brand-tag">Classic mathematics, made accessible</span></a>
+      
+
+<nav aria-label="Site">
+  <ul class="menu">
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Library</summary>
+        <ul>
+          
+          <li><a href="/browse/">Browse</a></li>
+          
+          <li><a href="/search/">Search</a></li>
+          
+          <li><a href="/stacks/">The Stacks</a></li>
+          
+          <li><a href="/wanted/">Wanted</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary>Contribute</summary>
+        <ul>
+          
+          <li><a href="/contribute/">Ways to contribute</a></li>
+          
+          <li><a href="/lend-your-ai/">Lend your AI</a></li>
+          
+          <li><a href="/build-on/">Build on our books</a></li>
+          
+          <li><a href="/queue/">Work queue</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    
+    <li><a href="/docs/">Docs</a></li>
+    
+    
+    
+    
+    
+    
+    <li>
+      <details>
+        <summary class="here">About</summary>
+        <ul>
+          
+          <li><a href="/about/">About Porism</a></li>
+          
+          <li><a href="/how-it-works/" aria-current="page">How it works</a></li>
+          
+        </ul>
+      </details>
+    </li>
+    
+    
+    <li><button type="button" class="theme-toggle" id="theme-toggle" aria-live="polite">Theme: Auto</button></li>
+  </ul>
+</nav>
+
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="how">
+<h1>How it works</h1>
+<p>This is how an old scan becomes a Porism edition. AI does most of the work, by design.</p>
+<p>The robot in these cartoons is Theon, our worker program. It is named after Theon of Alexandria, who edited Euclid’s <em>Elements</em>.</p>
+
+<h2 id="choosing">1. Choosing a book</h2>
+
+<figure class="theon call call-scout">
+<canvas id="scout-anim" role="img" aria-label="Animation. A robot labeled Theon 001138, in a scout's hat, checks old books arriving on a belt in a library. It tosses a Perpetual Calendar and General Reference Manual (1894) into a crate marked Not math, and a volume of Maxwell's Scientific Papers, which turns out to be a 1965 reprint, into a crate marked Later reprints. It puts Halmos's Measure Theory (1950) on a shelf marked Still in copyright, tagged 2046. Fourier's Théorie analytique de la chaleur (1822) passes every check. The robot rings a bell, and a person in a tweed jacket, face out of frame, stamps the rights approval. The robot changes to a hard hat and surveys the book, and a map unrolls showing nine chapters and 21 figures."></canvas>
+<figcaption>
+<button type="button" class="button button-small button-quiet" id="scout-toggle" hidden>Play</button>
+<span>Theon really did turn away the calendar and this copy of Maxwell, and really did propose the Fourier. The Halmos is our example of a book still in copyright.</span>
+</figcaption>
+</figure>
+
+<p>Some books are requested by readers. Others are found by Theon, who scouts for old scans that we can use. It checks that the book is old enough to be in the public domain, that the copy is not a later reprint, and that the scan is readable, with no obvious gaps.</p>
+<p>Then a human reviewer looks at the title page and the date, and approves the rights. No book is listed without that approval.</p>
+<p>Next comes a survey. Theon maps the chapters, counts the figures, and writes down how to tell apart the symbols that look alike in this book’s type, such as <em>a</em> and α. A second AI checks the survey, and each chapter becomes a job in the <a href="/queue/">work queue</a>.</p>
+
+<h2 id="transcribing">2. Transcribing</h2>
+
+<figure class="theon">
+  <canvas id="theon-anim" role="img" aria-label="Animation. A row of robots labeled Theon, each with a serial number, sleeps at desks in an old library. A volunteer plugs a cartridge labeled Claude into the first robot's head, then one labeled ChatGPT into the second. Each wakes, picks up a quill and transcribes a dusty book, faster and faster, until the finished pages form tall piles."></canvas>
+  <figcaption>
+    <button type="button" class="button button-small button-quiet" id="theon-toggle" hidden>Play</button>
+    <span>A volunteer plugs in their own Claude or ChatGPT plan, and Theon gets to work. The pace is for show.</span>
+  </figcaption>
+</figure>
+
+<p>A volunteer’s copy of Theon takes a chapter from the queue. The AI reads the page images and writes the chapter in <a href="https://pretextbook.org">PreTeXt</a>, formulas and all. Theon then runs automatic checks, for example that the file is valid PreTeXt, and hands the chapter in.</p>
+<p>Would you like to lend your AI? <a href="/lend-your-ai/">Here's how to set it up</a>.</p>
+
+<h2 id="checking">3. Checking</h2>
+<figure class="theon call">
+<canvas id="proofread-anim" data-assets="/assets/proofread" role="img" aria-label="Animation in the style of a video call with a shared screen: a scanned page on the left, its transcription on the right. A robot labeled Theon 001729 copies three pages: page 48 of Gibbs (1902), page 133 of Boole (1854) and page 204 of Whittaker and Watson (1915). A second robot, Theon 196883, joins and checks each line against the scan. In Gibbs it corrects an exponent of one half to three halves: the printed 3 is blotted. In Boole it restores six words that were skipped: character, but as implying a certain. In Whittaker and Watson it changes a Greek alpha to an italic a in two places."></canvas>
+<figcaption>
+<button type="button" class="button button-small button-quiet" id="proofread-toggle" hidden>Play</button>
+<span>One AI copies the page. A second, starting fresh, checks the copy against the scan. The pages are real, and so are the four mistakes: this is what our AI review found and fixed on <a href="https://archive.org/details/elementaryprinci00gibbrich/page/n71">Gibbs, p. 48</a>, <a href="https://archive.org/details/investigationofl00boolrich/page/n148">Boole, p. 133</a>, and <a href="https://archive.org/details/courseofmodernan00whituoft/page/n215">Whittaker and Watson, p. 204</a>. The robots’ remarks are paraphrased, and the pace is for show.</span>
+</figcaption>
+</figure>
+
+<p>A second AI, starting fresh, compares every page of the chapter with the scan. It corrects what it finds. If the scan leaves a real doubt that could change the meaning, the likeliest reading stays in the text with a note marked <strong>[?]</strong>.</p>
+<p>When the review is done and the automatic checks pass, the chapter is added to the book and listed in the <a href="/browse/">catalog</a>. At this point it gets an AI-reviewed badge. (<a href="/about/#listing">What the badges mean</a>)</p>
+
+<h2 id="figures">4. Redrawing the figures</h2>
+<figure class="theon call call-redraw">
+<canvas id="redraw-anim" role="img" aria-label="Animation. In a library, a robot labeled Theon looks at Fig. 87 of an old geometry book: two ovals that touch a line a at the same point A, and two slanted lines that touch the ovals. With a long folding arm it copies the figure onto a drawing board, but the ovals come out lumpy. It says: Perfect! A second robot, in a green visor, lays a clear tracing of the original over the drawing, and the corners glow red. It says: Bumpy polygons, not conics! The first robot crumples the sheet, throws it away and draws two smooth ovals. The tracing now fits, and a green check mark appears. The board turns around and becomes a computer screen. A reader wearing headphones, seen from behind, presses the arrow keys. The line a, the point A and the larger oval light up in turn, and a voice describes each one."></canvas>
+<figcaption>
+<button type="button" class="button button-small button-quiet" id="redraw-toggle" hidden>Play</button>
+<span>Theon redraws each figure so that a reader can explore it with a keyboard and a screen reader. This one, Fig. 87 of Veblen and Young’s <i>Projective Geometry</i> (1910), really was sent back once. The reviewer wrote: “A reader sees bumpy polygons, not conics.” The words in the headphones are from our edition.</span>
+</figcaption>
+</figure>
+
+<p>Until a book’s text is finished, its figures are pictures cut from the scan. Then Theon redraws them in <a href="https://prefigure.org">PreFigure</a>, so that a reader can explore them with a screen reader. A second AI compares each drawing with the original.</p>
+
+<h2 id="fixing">5. Fixing what we missed</h2>
+<p>No edition is ever closed. Every page has a <strong>Report a problem</strong> link, and a report about a misread word, formula or figure goes back into the queue as a new job.</p>
+
+<h2 id="learning">6. Learning from mistakes</h2>
+<figure class="theon call call-skills">
+<canvas id="skills-anim" role="img" aria-label="Animation. Three robots, each labeled Theon, copy pages in a library. On each page a reference such as § 5 is plain text when it should be a link. A fourth robot in a green visor circles the slip each time and sends a note up a glass tube to a fifth robot at the rules desk, who pins it up. At the third note the floor manager, a person whose face is out of frame, says: Three times? Draft a rule, please. The robot at the rules desk writes: Link every reference. The floor manager approves the rule and reads it into a microphone. All the robots look up, a copy of the rule drops into each one's head, and from then on their references are blue links. The visor robot approves the pages, then finds a new question, and the first note of a new kind goes up on the board."></canvas>
+<figcaption>
+<button type="button" class="button button-small button-quiet" id="skills-toggle" hidden>Play</button>
+<span>When the same slip turns up in three chapters, a person decides whether it needs a rule. One Theon drafts it, the person approves it, and then every Theon follows it. The slip here is a real one: our reviews have fixed missing or wrong links in 72 chapters and papers from 18 books.</span>
+</figcaption>
+</figure>
+
+<p>Theon works from written instructions, and those instructions can be improved too. Each review records what it corrected and why. Once per week, a script gathers the corrections that have the same cause. When one turns up in three or more chapters or figures, a human reviewer decides whether it calls for a new rule.</p>
+<p>If it does, Theon drafts the change to the instructions. A human reads it before it takes effect, because a wrong rule would affect every later book.</p>
+
+<h2 id="process">The whole process</h2>
+<p>Every step below is a job in the <a href="/queue/">work queue</a> or a check by a person. GitHub Actions handle the bookkeeping in between.</p>
+<figure class="process">
+<svg viewBox="0 0 1000 650" role="img" aria-labelledby="process-title process-desc" class="process-svg">
+  <title id="process-title">How a volume moves through Porism</title>
+  <desc id="process-desc">A state diagram. A request becomes wanted once a maintainer checks its rights, and scan ready once a good scan is found; a scout can also propose a backlog item straight to scan ready. An AI survey, then an AI survey review, makes the volume surveyed and creates one job per chapter. A volunteer's AI transcribes a chapter into a pull request, which goes to review; an AI review either sends it back for fixes or passes it, and the merge bot merges it. A listing pull request then lists the chapter, with a maintainer's rights sign-off the first time. Claims lapse after 48 hours and go back to the queue. Once every chapter is listed, one job redraws the volume's figures in PreFigure: an AI redraws, a second AI reviews against the scan, and a bot merges what passes. People proofread for badges, and readers' reports become fix jobs that go back through review.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" class="arrowhead"/>
+    </marker>
+  </defs>
+
+  <!-- Edges first, so nodes sit on top -->
+  <g class="edges" marker-end="url(#arr)">
+    <path d="M190 88 H286"/>
+    <path d="M440 88 H536"/>
+    <path d="M690 88 H786"/>
+    <path d="M190 196 C 380 196, 560 170, 605 120"/>
+    <path d="M865 116 V296"/>
+    <path d="M786 328 H694"/>
+    <path d="M536 328 H444"/>
+    <path d="M286 328 H194"/>
+    <path d="M190 340 C 250 345, 300 400, 345 466"/>
+    <path d="M115 356 V466"/>
+    <path d="M440 490 C 520 480, 575 420, 600 360"/>
+    <path d="M940 312 C 990 300, 990 358, 944 346"/>
+    <path d="M640 356 C 650 410, 700 410, 680 360"/>
+  </g>
+
+  <g class="edge-labels">
+    <text x="238" y="64" text-anchor="middle"><tspan class="who">👤</tspan> rights</text>
+    <text x="238" y="78" text-anchor="middle">checked</text>
+    <text x="488" y="64" text-anchor="middle"><tspan class="who">👤</tspan> good scan</text>
+    <text x="488" y="78" text-anchor="middle">found</text>
+    <text x="738" y="64" text-anchor="middle"><tspan class="who">🤖</tspan> survey,</text>
+    <text x="738" y="78" text-anchor="middle"><tspan class="who">🤖</tspan> its review</text>
+    <text x="240" y="152"><tspan class="who">🤖</tspan> scout proposes a record,</text>
+    <text x="240" y="167"><tspan class="who">👤</tspan> maintainer checks rights</text>
+    <text x="878" y="196"><tspan class="who">⚙</tspan> book repo +</text>
+    <text x="878" y="212">one job per</text>
+    <text x="878" y="228">chapter</text>
+    <text x="740" y="312" text-anchor="middle"><tspan class="who">🤖</tspan> transcribe</text>
+    <text x="490" y="298" text-anchor="middle"><tspan class="who">🤖</tspan> review passes,</text>
+    <text x="490" y="312" text-anchor="middle"><tspan class="who">⚙</tspan> merge bot</text>
+    <text x="240" y="312" text-anchor="middle"><tspan class="who">⚙</tspan> listing PR</text>
+    <text x="700" y="398"><tspan class="who">🤖</tspan> review finds</text>
+    <text x="700" y="412">errors, <tspan class="who">🤖</tspan> fix</text>
+    <text x="935" y="388" text-anchor="middle">claim lapses</text>
+    <text x="935" y="402" text-anchor="middle">after 48 h</text>
+    <text x="560" y="470" text-anchor="middle"><tspan class="who">🤖</tspan> fix job</text>
+    <text x="312" y="404"><tspan class="who">👤</tspan> reader</text>
+    <text x="312" y="418">reports a problem</text>
+    <text x="124" y="392"><tspan class="who">🤖</tspan> redraw</text>
+    <text x="124" y="408"><tspan class="who">🤖</tspan> review</text>
+    <text x="124" y="424"><tspan class="who">⚙</tspan> merge</text>
+  </g>
+
+  <g class="nodes">
+    <g class="node"><rect x="40" y="60" width="150" height="56" rx="12"/><text x="115" y="84" text-anchor="middle" class="n1">Requested</text><text x="115" y="102" text-anchor="middle" class="n2">anyone, by issue form</text></g>
+    <g class="node"><rect x="40" y="168" width="150" height="56" rx="12" class="faint"/><text x="115" y="192" text-anchor="middle" class="n1">Backlog item</text><text x="115" y="210" text-anchor="middle" class="n2">old scans, unchecked</text></g>
+    <g class="node"><rect x="290" y="60" width="150" height="56" rx="12"/><text x="365" y="84" text-anchor="middle" class="n1">Wanted</text><text x="365" y="102" text-anchor="middle" class="n2">rights OK, no scan</text></g>
+    <g class="node"><rect x="540" y="60" width="150" height="56" rx="12"/><text x="615" y="84" text-anchor="middle" class="n1">Scan ready</text><text x="615" y="102" text-anchor="middle" class="n2">in the work queue</text></g>
+    <g class="node"><rect x="790" y="60" width="150" height="56" rx="12"/><text x="865" y="84" text-anchor="middle" class="n1">Surveyed</text><text x="865" y="102" text-anchor="middle" class="n2">chapters and glyphs</text></g>
+    <g class="node"><rect x="790" y="300" width="150" height="56" rx="12"/><text x="865" y="324" text-anchor="middle" class="n1">Chapter to do</text><text x="865" y="342" text-anchor="middle" class="n2">claimed with /claim</text></g>
+    <g class="node"><rect x="540" y="300" width="150" height="56" rx="12"/><text x="615" y="324" text-anchor="middle" class="n1">In review</text><text x="615" y="342" text-anchor="middle" class="n2">pull request open</text></g>
+    <g class="node"><rect x="290" y="300" width="150" height="56" rx="12"/><text x="365" y="324" text-anchor="middle" class="n1">Merged</text><text x="365" y="342" text-anchor="middle" class="n2">in the book repo</text></g>
+    <g class="node listed"><rect x="40" y="470" width="150" height="56" rx="12"/><text x="115" y="494" text-anchor="middle" class="n1">Figures redrawn</text><text x="115" y="512" text-anchor="middle" class="n2">once all chapters listed</text></g>
+    <g class="node listed"><rect x="40" y="300" width="150" height="56" rx="12"/><text x="115" y="324" text-anchor="middle" class="n1">Listed</text><text x="115" y="342" text-anchor="middle" class="n2">scanned figures for now</text></g>
+    <g class="node"><rect x="290" y="470" width="150" height="56" rx="12" class="faint"/><text x="365" y="494" text-anchor="middle" class="n1">Report filed</text><text x="365" y="512" text-anchor="middle" class="n2">becomes a fix job</text></g>
+  </g>
+
+  <g class="aftercare" transform="translate(0 50)">
+    <text x="40" y="520" class="n1">After listing</text>
+    <text x="40" y="544"><tspan class="who">👤</tspan> people proofread and verify, earning Proofread and Verified badges</text>
+    <text x="40" y="566"><tspan class="who">👤</tspan> if no scout proposed it, a maintainer signs off its rights at first listing</text>
+  </g>
+
+  <g class="legend" transform="translate(650 570)">
+    <text x="0" y="0" class="n1">Who moves it</text>
+    <text x="0" y="24"><tspan class="who">🤖</tspan> a volunteer's AI (worker)</text>
+    <text x="0" y="46"><tspan class="who">👤</tspan> a person</text>
+    <text x="0" y="68"><tspan class="who">⚙</tspan> automatic (GitHub Actions)</text>
+  </g>
+</svg>
+</figure>
+
+</div>
+
+<script src="/assets/theon.js" defer></script>
+<script src="/assets/scout-anim.js" defer></script>
+<script src="/assets/worker-anim.js" defer></script>
+<script src="/assets/proofread-anim.js" defer></script>
+<script src="/assets/redraw-anim.js" defer></script>
+<script src="/assets/skills-anim.js" defer></script>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Porism lists editions hosted elsewhere and hosts no scans. Catalog data is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>: download it as <a href="/catalog.json">JSON</a> or <a href="/catalog.csv">CSV</a>.</p>
+      <p><a href="https://github.com/porism-library/porism-catalog">Source on GitHub</a> · <a href="/queue/">Work queue</a> · <a href="/feed.xml">Feed of new editions</a> · <a href="/about/#takedown">Rights and takedown</a>
+       · <a rel="me" href="https://mathstodon.xyz/@porism">Mathstodon</a>
+      </p>
+    </div>
+  </footer>
+  <script>
+    /* Menus open and close by themselves; this closes them on Esc, on a click elsewhere, and when focus moves on. */
+    (() => {
+      const menus = [...document.querySelectorAll(".site-header details")];
+      const close = (keep) => menus.forEach((m) => { if (m !== keep) m.open = false; });
+      menus.forEach((m) => m.addEventListener("toggle", () => { if (m.open) close(m); }));
+      document.addEventListener("click", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("focusin", (e) => close(e.target.closest(".site-header details")));
+      document.addEventListener("keydown", (e) => {
+        const open = e.key === "Escape" && menus.find((m) => m.open);
+        if (!open) return;
+        if (open.contains(document.activeElement)) open.querySelector("summary").focus();
+        open.open = false;
+      });
+    })();
+  </script>
+  <script>
+    /* Theme toggle: Auto (follow the system), Light, Dark. */
+    (() => {
+      const btn = document.getElementById("theme-toggle");
+      const order = ["auto", "light", "dark"];
+      const label = { auto: "Auto", light: "Light", dark: "Dark" };
+      let current = document.documentElement.dataset.theme || "auto";
+      const show = () => { btn.textContent = `Theme: ${label[current]}`; btn.title = "Switch between automatic, light and dark colors"; };
+      show();
+      btn.addEventListener("click", () => {
+        current = order[(order.indexOf(current) + 1) % order.length];
+        if (current === "auto") delete document.documentElement.dataset.theme;
+        else document.documentElement.dataset.theme = current;
+        try { current === "auto" ? localStorage.removeItem("porism-theme") : localStorage.setItem("porism-theme", current); } catch (e) {}
+        show();
+      });
+    })();
+  </script>
+  
+</body>
+</html>
